@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Washington (MD only)",
-    "as_of": "2026-11-28T00:00:00Z",
+    "as_of": "2026-11-29T00:00:00Z",
     "month_ago": {
-      "diesel": 6.379,
-      "midgrade": 4.763,
-      "premium": 5.109,
-      "regular": 4.132
+      "diesel": 6.376,
+      "midgrade": 4.725,
+      "premium": 5.102,
+      "regular": 4.118
     },
     "prices": {
-      "diesel": 5.92,
-      "midgrade": 4.316,
-      "premium": 4.625,
-      "regular": 3.631
+      "diesel": 5.903,
+      "midgrade": 4.31,
+      "premium": 4.622,
+      "regular": 3.61
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 6.076,
-      "midgrade": 4.436,
-      "premium": 4.766,
-      "regular": 3.766
+      "diesel": 6.063,
+      "midgrade": 4.42,
+      "premium": 4.735,
+      "regular": 3.752
     },
     "year_ago": {
-      "diesel": 3.846,
-      "midgrade": 3.617,
-      "premium": 3.955,
-      "regular": 3.031
+      "diesel": 3.841,
+      "midgrade": 3.592,
+      "premium": 3.92,
+      "regular": 3.01
     },
     "yesterday": {
-      "diesel": 5.94,
-      "midgrade": 4.327,
-      "premium": 4.664,
-      "regular": 3.655
+      "diesel": 5.92,
+      "midgrade": 4.316,
+      "premium": 4.625,
+      "regular": 3.631
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-11-28T23:44:35.125558Z",
+  "generated_at": "2026-11-29T17:51:01.486587Z",
   "name": "Bethesda, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
