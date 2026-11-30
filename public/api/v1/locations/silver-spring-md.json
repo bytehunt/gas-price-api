@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-11-30T00:16:19.249827Z",
+  "generated_at": "2026-11-30T08:16:53.235364Z",
   "name": "Silver Spring, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -53,8 +53,8 @@
   "place": {
     "country": "US",
     "display_name": "20910, Montgomery County, Maryland, United States",
-    "lat": 38.9972756,
-    "lon": -77.027152,
+    "lat": 38.9972631,
+    "lon": -77.0271485,
     "query": "20910",
     "region": "Maryland"
   },
@@ -175,7 +175,7 @@
       },
       "brand": "7-Eleven",
       "cash_prices": {},
-      "distance_mi": 0.77,
+      "distance_mi": 0.76,
       "id": "osm:way/79437843",
       "lat": 38.986193,
       "lon": -77.0272302,
@@ -307,7 +307,7 @@
       },
       "brand": "Marathon",
       "cash_prices": {},
-      "distance_mi": 1.17,
+      "distance_mi": 1.18,
       "id": "osm:way/89364163",
       "lat": 39.0106386,
       "lon": -77.0406694,
@@ -615,7 +615,7 @@
       },
       "brand": null,
       "cash_prices": {},
-      "distance_mi": 2.06,
+      "distance_mi": 2.05,
       "id": "osm:way/91898654",
       "lat": 38.9675316,
       "lon": -77.0268585,
