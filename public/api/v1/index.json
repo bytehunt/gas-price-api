@@ -1,11 +1,20 @@
 {
-  "degraded_count": 0,
+  "degraded_count": 8,
   "endpoints": {
     "index": "api/v1/index.json",
     "location": "api/v1/locations/{slug}.json",
     "summary": "api/v1/summary.json"
   },
-  "failures": [],
+  "failures": [
+    "belair-rd-baltimore: https://nominatim.openstreetmap.org/search failed after 3 attempts: https://nominatim.openstreetmap.org/search -> HTTP 629",
+    "rockville-md: https://nominatim.openstreetmap.org/search failed after 3 attempts: https://nominatim.openstreetmap.org/search -> HTTP 629",
+    "silver-spring-md: https://nominatim.openstreetmap.org/search failed after 3 attempts: https://nominatim.openstreetmap.org/search -> HTTP 629",
+    "bethesda-md: https://nominatim.openstreetmap.org/search failed after 3 attempts: https://nominatim.openstreetmap.org/search -> HTTP 629",
+    "columbia-md: https://nominatim.openstreetmap.org/search failed after 3 attempts: https://nominatim.openstreetmap.org/search -> HTTP 629",
+    "baltimore-md: https://nominatim.openstreetmap.org/search failed after 3 attempts: https://nominatim.openstreetmap.org/search -> HTTP 629",
+    "annapolis-md: https://nominatim.openstreetmap.org/search failed after 3 attempts: https://nominatim.openstreetmap.org/search -> HTTP 629",
+    "frederick-md: https://nominatim.openstreetmap.org/search failed after 3 attempts: https://nominatim.openstreetmap.org/search -> HTTP 629"
+  ],
   "fuels": {
     "diesel": "Diesel",
     "e85": "E85",
@@ -14,45 +23,45 @@
     "regular": "Regular",
     "unl88": "UNL88 (E15)"
   },
-  "generated_at": "2026-11-30T08:13:15.024114+00:00",
+  "generated_at": "2026-11-30T22:29:52.728763+00:00",
   "location_count": 11,
   "locations": [
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-11-29T00:00:00Z",
+        "as_of": "2026-11-30T00:00:00Z",
         "month_ago": {
-          "diesel": 6.335,
-          "midgrade": 4.558,
-          "premium": 4.889,
-          "regular": 3.994
+          "diesel": 6.314,
+          "midgrade": 4.539,
+          "premium": 4.872,
+          "regular": 3.964
         },
         "prices": {
-          "diesel": 5.783,
-          "midgrade": 4.071,
-          "premium": 4.365,
-          "regular": 3.511
+          "diesel": 5.775,
+          "midgrade": 4.07,
+          "premium": 4.373,
+          "regular": 3.509
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.973,
-          "midgrade": 4.199,
-          "premium": 4.483,
-          "regular": 3.626
+          "diesel": 5.959,
+          "midgrade": 4.193,
+          "premium": 4.479,
+          "regular": 3.617
         },
         "year_ago": {
-          "diesel": 3.793,
-          "midgrade": 3.526,
-          "premium": 3.795,
-          "regular": 2.998
+          "diesel": 3.785,
+          "midgrade": 3.508,
+          "premium": 3.786,
+          "regular": 2.992
         },
         "yesterday": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         }
       },
       "cheapest": {},
@@ -64,7 +73,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-11-30T08:13:16.636346Z",
+      "generated_at": "2026-11-30T22:29:54.047539Z",
       "name": "Mulberry St (Downtown Baltimore)",
       "place": {
         "country": "US",
@@ -114,39 +123,39 @@
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-11-29T00:00:00Z",
+        "as_of": "2026-11-30T00:00:00Z",
         "month_ago": {
-          "diesel": 6.335,
-          "midgrade": 4.558,
-          "premium": 4.889,
-          "regular": 3.994
+          "diesel": 6.314,
+          "midgrade": 4.539,
+          "premium": 4.872,
+          "regular": 3.964
         },
         "prices": {
-          "diesel": 5.783,
-          "midgrade": 4.071,
-          "premium": 4.365,
-          "regular": 3.511
+          "diesel": 5.775,
+          "midgrade": 4.07,
+          "premium": 4.373,
+          "regular": 3.509
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.973,
-          "midgrade": 4.199,
-          "premium": 4.483,
-          "regular": 3.626
+          "diesel": 5.959,
+          "midgrade": 4.193,
+          "premium": 4.479,
+          "regular": 3.617
         },
         "year_ago": {
-          "diesel": 3.793,
-          "midgrade": 3.526,
-          "premium": 3.795,
-          "regular": 2.998
+          "diesel": 3.785,
+          "midgrade": 3.508,
+          "premium": 3.786,
+          "regular": 2.992
         },
         "yesterday": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         }
       },
       "cheapest": {},
@@ -158,7 +167,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-11-30T08:13:57.548842Z",
+      "generated_at": "2026-11-30T22:33:26.861162Z",
       "name": "Compass Rd (Middle River)",
       "place": {
         "country": "US",
@@ -208,39 +217,39 @@
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-11-29T00:00:00Z",
+        "as_of": "2026-11-30T00:00:00Z",
         "month_ago": {
-          "diesel": 6.335,
-          "midgrade": 4.558,
-          "premium": 4.889,
-          "regular": 3.994
+          "diesel": 6.314,
+          "midgrade": 4.539,
+          "premium": 4.872,
+          "regular": 3.964
         },
         "prices": {
-          "diesel": 5.783,
-          "midgrade": 4.071,
-          "premium": 4.365,
-          "regular": 3.511
+          "diesel": 5.775,
+          "midgrade": 4.07,
+          "premium": 4.373,
+          "regular": 3.509
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.973,
-          "midgrade": 4.199,
-          "premium": 4.483,
-          "regular": 3.626
+          "diesel": 5.959,
+          "midgrade": 4.193,
+          "premium": 4.479,
+          "regular": 3.617
         },
         "year_ago": {
-          "diesel": 3.793,
-          "midgrade": 3.526,
-          "premium": 3.795,
-          "regular": 2.998
+          "diesel": 3.785,
+          "midgrade": 3.508,
+          "premium": 3.786,
+          "regular": 2.992
         },
         "yesterday": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         }
       },
       "cheapest": {},
@@ -252,7 +261,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-11-30T08:14:44.941119Z",
+      "generated_at": "2026-11-30T22:37:07.611973Z",
       "name": "Pulaski Hwy (Rosedale)",
       "place": {
         "country": "US",
@@ -358,7 +367,7 @@
       },
       "radius_mi": 3.0,
       "slug": "belair-rd-baltimore",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -452,7 +461,7 @@
       },
       "radius_mi": 5.0,
       "slug": "rockville-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -546,7 +555,7 @@
       },
       "radius_mi": 5.0,
       "slug": "silver-spring-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -640,7 +649,7 @@
       },
       "radius_mi": 5.0,
       "slug": "bethesda-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -734,7 +743,7 @@
       },
       "radius_mi": 7.0,
       "slug": "columbia-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -828,7 +837,7 @@
       },
       "radius_mi": 6.0,
       "slug": "baltimore-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -922,7 +931,7 @@
       },
       "radius_mi": 5.0,
       "slug": "annapolis-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -1016,7 +1025,7 @@
       },
       "radius_mi": 8.0,
       "slug": "frederick-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {

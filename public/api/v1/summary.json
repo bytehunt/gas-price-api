@@ -1,10 +1,10 @@
 {
   "cheapest_area_average_by_fuel": {
     "diesel": {
-      "area": "Annapolis",
-      "location": "Annapolis, MD",
-      "location_slug": "annapolis-md",
-      "price": 5.782,
+      "area": "Baltimore",
+      "location": "Mulberry St (Downtown Baltimore)",
+      "location_slug": "mulberry-st-baltimore",
+      "price": 5.775,
       "scope": "metro",
       "source": "aaa"
     },
@@ -18,8 +18,8 @@
     },
     "premium": {
       "area": "Baltimore",
-      "location": "Mulberry St (Downtown Baltimore)",
-      "location_slug": "mulberry-st-baltimore",
+      "location": "Belair Rd (Hamilton)",
+      "location_slug": "belair-rd-baltimore",
       "price": 4.365,
       "scope": "metro",
       "source": "aaa"
@@ -28,17 +28,17 @@
       "area": "Baltimore",
       "location": "Mulberry St (Downtown Baltimore)",
       "location_slug": "mulberry-st-baltimore",
-      "price": 3.511,
+      "price": 3.509,
       "scope": "metro",
       "source": "aaa"
     }
   },
   "cheapest_by_fuel": {},
-  "generated_at": "2026-11-30T08:13:15.024114+00:00",
+  "generated_at": "2026-11-30T22:29:52.728763+00:00",
   "locations": [
     {
       "area": "Baltimore",
-      "area_average_regular": 3.511,
+      "area_average_regular": 3.509,
       "degraded": false,
       "name": "Mulberry St (Downtown Baltimore)",
       "regular": null,
@@ -48,7 +48,7 @@
     },
     {
       "area": "Baltimore",
-      "area_average_regular": 3.511,
+      "area_average_regular": 3.509,
       "degraded": false,
       "name": "Compass Rd (Middle River)",
       "regular": null,
@@ -58,7 +58,7 @@
     },
     {
       "area": "Baltimore",
-      "area_average_regular": 3.511,
+      "area_average_regular": 3.509,
       "degraded": false,
       "name": "Pulaski Hwy (Rosedale)",
       "regular": null,
@@ -73,7 +73,7 @@
       "name": "Belair Rd (Hamilton)",
       "regular": null,
       "slug": "belair-rd-baltimore",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -83,7 +83,7 @@
       "name": "Rockville, MD",
       "regular": null,
       "slug": "rockville-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -93,7 +93,7 @@
       "name": "Silver Spring, MD",
       "regular": null,
       "slug": "silver-spring-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -103,7 +103,7 @@
       "name": "Bethesda, MD",
       "regular": null,
       "slug": "bethesda-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -113,7 +113,7 @@
       "name": "Columbia, MD",
       "regular": null,
       "slug": "columbia-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -123,7 +123,7 @@
       "name": "Baltimore, MD",
       "regular": null,
       "slug": "baltimore-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -133,7 +133,7 @@
       "name": "Annapolis, MD",
       "regular": null,
       "slug": "annapolis-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -143,7 +143,7 @@
       "name": "Frederick, MD",
       "regular": null,
       "slug": "frederick-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     }
   ],
