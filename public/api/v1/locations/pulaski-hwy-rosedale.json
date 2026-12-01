@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Baltimore",
-    "as_of": "2026-11-30T00:00:00Z",
+    "as_of": "2026-12-01T00:00:00Z",
     "month_ago": {
-      "diesel": 6.314,
-      "midgrade": 4.539,
-      "premium": 4.872,
-      "regular": 3.964
+      "diesel": 6.302,
+      "midgrade": 4.514,
+      "premium": 4.854,
+      "regular": 3.95
     },
     "prices": {
-      "diesel": 5.775,
-      "midgrade": 4.07,
-      "premium": 4.373,
-      "regular": 3.509
+      "diesel": 5.689,
+      "midgrade": 4.036,
+      "premium": 4.341,
+      "regular": 3.455
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.959,
-      "midgrade": 4.193,
-      "premium": 4.479,
-      "regular": 3.617
+      "diesel": 5.96,
+      "midgrade": 4.166,
+      "premium": 4.461,
+      "regular": 3.604
     },
     "year_ago": {
-      "diesel": 3.785,
-      "midgrade": 3.508,
-      "premium": 3.786,
-      "regular": 2.992
+      "diesel": 3.792,
+      "midgrade": 3.509,
+      "premium": 3.785,
+      "regular": 2.988
     },
     "yesterday": {
-      "diesel": 5.783,
-      "midgrade": 4.071,
-      "premium": 4.365,
-      "regular": 3.511
+      "diesel": 5.775,
+      "midgrade": 4.07,
+      "premium": 4.373,
+      "regular": 3.509
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-11-30T22:37:07.611973Z",
+  "generated_at": "2026-12-01T16:02:34.677852Z",
   "name": "Pulaski Hwy (Rosedale)",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"

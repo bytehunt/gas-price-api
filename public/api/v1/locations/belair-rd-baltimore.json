@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Baltimore",
-    "as_of": "2026-11-29T00:00:00Z",
+    "as_of": "2026-12-01T00:00:00Z",
     "month_ago": {
-      "diesel": 6.335,
-      "midgrade": 4.558,
-      "premium": 4.889,
-      "regular": 3.994
+      "diesel": 6.302,
+      "midgrade": 4.514,
+      "premium": 4.854,
+      "regular": 3.95
     },
     "prices": {
-      "diesel": 5.783,
-      "midgrade": 4.071,
-      "premium": 4.365,
-      "regular": 3.511
+      "diesel": 5.689,
+      "midgrade": 4.036,
+      "premium": 4.341,
+      "regular": 3.455
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.973,
-      "midgrade": 4.199,
-      "premium": 4.483,
-      "regular": 3.626
+      "diesel": 5.96,
+      "midgrade": 4.166,
+      "premium": 4.461,
+      "regular": 3.604
     },
     "year_ago": {
-      "diesel": 3.793,
-      "midgrade": 3.526,
-      "premium": 3.795,
-      "regular": 2.998
+      "diesel": 3.792,
+      "midgrade": 3.509,
+      "premium": 3.785,
+      "regular": 2.988
     },
     "yesterday": {
-      "diesel": 5.79,
-      "midgrade": 4.079,
-      "premium": 4.386,
-      "regular": 3.519
+      "diesel": 5.775,
+      "midgrade": 4.07,
+      "premium": 4.373,
+      "regular": 3.509
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-11-30T08:15:25.756905Z",
+  "generated_at": "2026-12-01T16:03:03.826295Z",
   "name": "Belair Rd (Hamilton)",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -73,8 +73,7 @@
     "overpass",
     "aaa"
   ],
-  "stale": true,
-  "stale_as_of": "2026-11-30T22:29:52.728763+00:00",
+  "stale": false,
   "station_prices": false,
   "stations": [
     {

@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Washington (MD only)",
-    "as_of": "2026-11-29T00:00:00Z",
+    "as_of": "2026-12-01T00:00:00Z",
     "month_ago": {
-      "diesel": 6.376,
-      "midgrade": 4.725,
-      "premium": 5.102,
-      "regular": 4.118
+      "diesel": 6.351,
+      "midgrade": 4.698,
+      "premium": 5.077,
+      "regular": 4.077
     },
     "prices": {
-      "diesel": 5.903,
-      "midgrade": 4.31,
-      "premium": 4.622,
-      "regular": 3.61
+      "diesel": 5.843,
+      "midgrade": 4.21,
+      "premium": 4.551,
+      "regular": 3.569
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 6.063,
-      "midgrade": 4.42,
-      "premium": 4.735,
-      "regular": 3.752
+      "diesel": 6.051,
+      "midgrade": 4.35,
+      "premium": 4.687,
+      "regular": 3.726
     },
     "year_ago": {
-      "diesel": 3.841,
-      "midgrade": 3.592,
-      "premium": 3.92,
-      "regular": 3.01
+      "diesel": 3.829,
+      "midgrade": 3.596,
+      "premium": 3.949,
+      "regular": 3.016
     },
     "yesterday": {
-      "diesel": 5.92,
-      "midgrade": 4.316,
-      "premium": 4.625,
-      "regular": 3.631
+      "diesel": 5.887,
+      "midgrade": 4.25,
+      "premium": 4.582,
+      "regular": 3.59
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-11-30T08:16:53.235364Z",
+  "generated_at": "2026-12-01T16:04:25.888186Z",
   "name": "Silver Spring, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -53,8 +53,8 @@
   "place": {
     "country": "US",
     "display_name": "20910, Montgomery County, Maryland, United States",
-    "lat": 38.9972631,
-    "lon": -77.0271485,
+    "lat": 38.9972673,
+    "lon": -77.0271486,
     "query": "20910",
     "region": "Maryland"
   },
@@ -73,8 +73,7 @@
     "overpass",
     "aaa"
   ],
-  "stale": true,
-  "stale_as_of": "2026-11-30T22:29:52.728763+00:00",
+  "stale": false,
   "station_prices": false,
   "stations": [
     {
@@ -176,7 +175,7 @@
       },
       "brand": "7-Eleven",
       "cash_prices": {},
-      "distance_mi": 0.76,
+      "distance_mi": 0.77,
       "id": "osm:way/79437843",
       "lat": 38.986193,
       "lon": -77.0272302,
@@ -308,7 +307,7 @@
       },
       "brand": "Marathon",
       "cash_prices": {},
-      "distance_mi": 1.18,
+      "distance_mi": 1.17,
       "id": "osm:way/89364163",
       "lat": 39.0106386,
       "lon": -77.0406694,
