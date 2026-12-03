@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Annapolis",
-    "as_of": "2026-12-01T00:00:00Z",
+    "as_of": "2026-12-03T00:00:00Z",
     "month_ago": {
-      "diesel": 6.306,
-      "midgrade": 4.588,
-      "premium": 4.904,
-      "regular": 3.955
+      "diesel": 6.293,
+      "midgrade": 4.617,
+      "premium": 4.919,
+      "regular": 3.945
     },
     "prices": {
-      "diesel": 5.71,
-      "midgrade": 4.134,
-      "premium": 4.389,
-      "regular": 3.455
+      "diesel": 5.631,
+      "midgrade": 4.049,
+      "premium": 4.386,
+      "regular": 3.429
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.962,
-      "midgrade": 4.31,
-      "premium": 4.527,
-      "regular": 3.605
+      "diesel": 5.8,
+      "midgrade": 4.139,
+      "premium": 4.452,
+      "regular": 3.532
     },
     "year_ago": {
-      "diesel": 3.838,
-      "midgrade": 3.6,
-      "premium": 3.889,
-      "regular": 2.993
+      "diesel": 3.816,
+      "midgrade": 3.598,
+      "premium": 3.898,
+      "regular": 2.994
     },
     "yesterday": {
-      "diesel": 5.787,
-      "midgrade": 4.171,
-      "premium": 4.446,
-      "regular": 3.515
+      "diesel": 5.658,
+      "midgrade": 4.088,
+      "premium": 4.373,
+      "regular": 3.439
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-01T16:07:31.619782Z",
+  "generated_at": "2026-12-03T17:24:06.051413Z",
   "name": "Annapolis, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"

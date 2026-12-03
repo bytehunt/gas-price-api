@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Baltimore",
-    "as_of": "2026-12-01T00:00:00Z",
+    "as_of": "2026-12-03T00:00:00Z",
     "month_ago": {
-      "diesel": 6.302,
-      "midgrade": 4.514,
-      "premium": 4.854,
-      "regular": 3.95
+      "diesel": 6.292,
+      "midgrade": 4.532,
+      "premium": 4.851,
+      "regular": 3.939
     },
     "prices": {
-      "diesel": 5.689,
-      "midgrade": 4.036,
-      "premium": 4.341,
-      "regular": 3.455
+      "diesel": 5.618,
+      "midgrade": 3.997,
+      "premium": 4.309,
+      "regular": 3.421
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.96,
-      "midgrade": 4.166,
-      "premium": 4.461,
-      "regular": 3.604
+      "diesel": 5.816,
+      "midgrade": 4.08,
+      "premium": 4.406,
+      "regular": 3.531
     },
     "year_ago": {
-      "diesel": 3.792,
-      "midgrade": 3.509,
-      "premium": 3.785,
-      "regular": 2.988
+      "diesel": 3.783,
+      "midgrade": 3.501,
+      "premium": 3.788,
+      "regular": 2.984
     },
     "yesterday": {
-      "diesel": 5.775,
-      "midgrade": 4.07,
-      "premium": 4.373,
-      "regular": 3.509
+      "diesel": 5.643,
+      "midgrade": 4.012,
+      "premium": 4.322,
+      "regular": 3.432
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-01T16:01:57.469016Z",
+  "generated_at": "2026-12-03T17:17:27.769438Z",
   "name": "Compass Rd (Middle River)",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
