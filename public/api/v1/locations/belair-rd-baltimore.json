@@ -37,7 +37,7 @@
     }
   },
   "cheapest": {},
-  "count": 51,
+  "count": 50,
   "degraded": false,
   "fuels": [
     "regular",
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-04T09:41:38.539706Z",
+  "generated_at": "2026-12-04T20:50:37.359981Z",
   "name": "Belair Rd (Hamilton)",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -173,28 +173,6 @@
         "postal_code": null,
         "region": null
       },
-      "brand": "Royal Farms",
-      "cash_prices": {},
-      "distance_mi": 0.61,
-      "id": "osm:node/14140131963",
-      "lat": 39.3416449,
-      "lon": -76.5460031,
-      "name": "Royal Farms",
-      "prices": {},
-      "rating": null,
-      "ratings_count": null,
-      "source": "overpass",
-      "url": "https://www.openstreetmap.org/node/14140131963"
-    },
-    {
-      "address": {
-        "city": null,
-        "country": null,
-        "line1": null,
-        "line2": null,
-        "postal_code": null,
-        "region": null
-      },
       "brand": null,
       "cash_prices": {},
       "distance_mi": 1.25,
@@ -239,7 +217,7 @@
         "postal_code": null,
         "region": "MD"
       },
-      "brand": "Carroll",
+      "brand": null,
       "cash_prices": {},
       "distance_mi": 1.34,
       "id": "osm:way/336184840",
@@ -365,28 +343,6 @@
     {
       "address": {
         "city": "Baltimore",
-        "country": null,
-        "line1": "4725 Harford Road",
-        "line2": null,
-        "postal_code": "21214",
-        "region": "MD"
-      },
-      "brand": "BP",
-      "cash_prices": {},
-      "distance_mi": 1.61,
-      "id": "osm:way/336215565",
-      "lat": 39.3441557,
-      "lon": -76.5676509,
-      "name": "bp",
-      "prices": {},
-      "rating": null,
-      "ratings_count": null,
-      "source": "overpass",
-      "url": "https://www.openstreetmap.org/way/336215565"
-    },
-    {
-      "address": {
-        "city": "Baltimore",
         "country": "US",
         "line1": "5330 Frankford Avenue",
         "line2": null,
@@ -408,12 +364,12 @@
     },
     {
       "address": {
-        "city": "Rosedale",
+        "city": null,
         "country": null,
-        "line1": "6321 Kenwood Avenue",
+        "line1": null,
         "line2": null,
-        "postal_code": "21237",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
       "brand": "Shell",
       "cash_prices": {},
@@ -496,14 +452,14 @@
     },
     {
       "address": {
-        "city": "Baltimore",
+        "city": null,
         "country": null,
-        "line1": "5920 Moravia Road",
+        "line1": null,
         "line2": null,
-        "postal_code": "21206",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
-      "brand": "Shell",
+      "brand": null,
       "cash_prices": {},
       "distance_mi": 2.22,
       "id": "osm:way/191858851",
@@ -569,7 +525,7 @@
         "postal_code": "21206",
         "region": "MD"
       },
-      "brand": "Exxon",
+      "brand": null,
       "cash_prices": {},
       "distance_mi": 2.26,
       "id": "osm:way/336177294",
@@ -1031,7 +987,7 @@
         "postal_code": null,
         "region": null
       },
-      "brand": "Carroll",
+      "brand": null,
       "cash_prices": {},
       "distance_mi": 2.94,
       "id": "osm:way/157633062",
@@ -1053,7 +1009,7 @@
         "postal_code": null,
         "region": null
       },
-      "brand": "Carroll",
+      "brand": null,
       "cash_prices": {},
       "distance_mi": 2.94,
       "id": "osm:way/298545274",
@@ -1075,7 +1031,29 @@
         "postal_code": null,
         "region": null
       },
-      "brand": "Carroll",
+      "brand": "Royal Farms",
+      "cash_prices": {},
+      "distance_mi": 2.94,
+      "id": "osm:node/1484970024",
+      "lat": 39.3410905,
+      "lon": -76.4836568,
+      "name": "Royal Farms",
+      "prices": {},
+      "rating": null,
+      "ratings_count": null,
+      "source": "overpass",
+      "url": "https://www.openstreetmap.org/node/1484970024"
+    },
+    {
+      "address": {
+        "city": null,
+        "country": null,
+        "line1": null,
+        "line2": null,
+        "postal_code": null,
+        "region": null
+      },
+      "brand": null,
       "cash_prices": {},
       "distance_mi": 2.95,
       "id": "osm:way/157633064",
@@ -1185,7 +1163,7 @@
         "postal_code": "21206",
         "region": "MD"
       },
-      "brand": "Carroll",
+      "brand": null,
       "cash_prices": {},
       "distance_mi": 0.0,
       "id": "osm:way/336169992",
