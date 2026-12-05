@@ -1,11 +1,23 @@
 {
-  "degraded_count": 0,
+  "degraded_count": 11,
   "endpoints": {
     "index": "api/v1/index.json",
     "location": "api/v1/locations/{slug}.json",
     "summary": "api/v1/summary.json"
   },
-  "failures": [],
+  "failures": [
+    "mulberry-st-baltimore: lost price data, served stale",
+    "compass-rd-middle-river: lost price data, served stale",
+    "pulaski-hwy-rosedale: lost price data, served stale",
+    "belair-rd-baltimore: lost price data, served stale",
+    "rockville-md: lost price data, served stale",
+    "silver-spring-md: lost price data, served stale",
+    "bethesda-md: lost price data, served stale",
+    "columbia-md: lost price data, served stale",
+    "baltimore-md: lost price data, served stale",
+    "annapolis-md: lost price data, served stale",
+    "frederick-md: lost price data, served stale"
+  ],
   "fuels": {
     "diesel": "Diesel",
     "e85": "E85",
@@ -14,7 +26,7 @@
     "regular": "Regular",
     "unl88": "UNL88 (E15)"
   },
-  "generated_at": "2026-12-05T02:53:40.127210+00:00",
+  "generated_at": "2026-12-05T11:52:47.405959+00:00",
   "location_count": 11,
   "locations": [
     {
@@ -76,7 +88,7 @@
       },
       "radius_mi": 3.0,
       "slug": "mulberry-st-baltimore",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -170,7 +182,7 @@
       },
       "radius_mi": 3.0,
       "slug": "compass-rd-middle-river",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -264,7 +276,7 @@
       },
       "radius_mi": 3.0,
       "slug": "pulaski-hwy-rosedale",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -358,7 +370,7 @@
       },
       "radius_mi": 3.0,
       "slug": "belair-rd-baltimore",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -452,7 +464,7 @@
       },
       "radius_mi": 5.0,
       "slug": "rockville-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -546,7 +558,7 @@
       },
       "radius_mi": 5.0,
       "slug": "silver-spring-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -640,7 +652,7 @@
       },
       "radius_mi": 5.0,
       "slug": "bethesda-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -734,7 +746,7 @@
       },
       "radius_mi": 7.0,
       "slug": "columbia-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -828,7 +840,7 @@
       },
       "radius_mi": 6.0,
       "slug": "baltimore-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -922,7 +934,7 @@
       },
       "radius_mi": 5.0,
       "slug": "annapolis-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -1016,7 +1028,7 @@
       },
       "radius_mi": 8.0,
       "slug": "frederick-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
