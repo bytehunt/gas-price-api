@@ -1,69 +1,32 @@
 {
-  "benchmark": {
-    "area": "Baltimore",
-    "as_of": "2026-12-04T00:00:00Z",
-    "month_ago": {
-      "diesel": 6.285,
-      "midgrade": 4.522,
-      "premium": 4.839,
-      "regular": 3.924
-    },
-    "prices": {
-      "diesel": 5.595,
-      "midgrade": 4.017,
-      "premium": 4.327,
-      "regular": 3.436
-    },
-    "scope": "metro",
-    "source": "aaa",
-    "url": "https://gasprices.aaa.com/?state=MD",
-    "week_ago": {
-      "diesel": 5.806,
-      "midgrade": 4.071,
-      "premium": 4.416,
-      "regular": 3.528
-    },
-    "year_ago": {
-      "diesel": 3.784,
-      "midgrade": 3.495,
-      "premium": 3.778,
-      "regular": 2.978
-    },
-    "yesterday": {
-      "diesel": 5.618,
-      "midgrade": 3.997,
-      "premium": 4.309,
-      "regular": 3.421
-    }
-  },
+  "benchmark": null,
   "cheapest": {},
   "count": 60,
-  "degraded": false,
+  "degraded": true,
   "fuels": [
     "regular",
     "midgrade",
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-05T02:53:41.900803Z",
+  "generated_at": "2026-12-05T20:26:43.167165Z",
   "name": "Mulberry St (Downtown Baltimore)",
   "notes": [
-    "no per-station prices for this area; station locations plus area averages",
-    "overpass: all overpass endpoints failed: https://overpass.private.coffee/api/interpreter -> non-JSON response ('<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\n    \"http://www.w3.org/T')",
-    "aaa: https://gasprices.aaa.com/?state=MD -> HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+    "aaa: https://gasprices.aaa.com/?state=MD -> HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
+    "no per-station prices for this area; station locations plus area averages"
   ],
   "place": {
     "country": "US",
     "display_name": "427, West Mulberry Street, Chinatown, Downtown, Baltimore, Maryland, 21201, United States",
-    "lat": 39.293778,
-    "lon": -76.6221733,
+    "lat": 39.293779,
+    "lon": -76.6221706,
     "query": "427 W Mulberry St, Baltimore, MD",
     "region": "Maryland"
   },
   "price_coverage": {
-    "area_level": true,
+    "area_level": false,
     "detail": "US per-station prices are a licensed commercial product (OPIS, GasBuddy Business), not public data, so no free provider can supply them. Station locations are complete; prices here are area averages.",
-    "price_source": "aaa",
+    "price_source": null,
     "reason": "no_free_source",
     "station_level": false,
     "station_source": "overpass"
@@ -72,11 +35,9 @@
   "schema_version": "1",
   "slug": "mulberry-st-baltimore",
   "sources": [
-    "overpass",
-    "aaa"
+    "overpass"
   ],
-  "stale": true,
-  "stale_as_of": "2026-12-05T11:52:47.405959+00:00",
+  "stale": false,
   "station_prices": false,
   "stations": [
     {
