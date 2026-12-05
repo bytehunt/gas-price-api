@@ -14,7 +14,7 @@
     "regular": "Regular",
     "unl88": "UNL88 (E15)"
   },
-  "generated_at": "2026-12-04T20:47:02.097039+00:00",
+  "generated_at": "2026-12-05T02:53:40.127210+00:00",
   "location_count": 11,
   "locations": [
     {
@@ -64,13 +64,13 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:47:03.673942Z",
+      "generated_at": "2026-12-05T02:53:41.900803Z",
       "name": "Mulberry St (Downtown Baltimore)",
       "place": {
         "country": "US",
         "display_name": "427, West Mulberry Street, Chinatown, Downtown, Baltimore, Maryland, 21201, United States",
-        "lat": 39.293779,
-        "lon": -76.6221706,
+        "lat": 39.293778,
+        "lon": -76.6221733,
         "query": "427 W Mulberry St, Baltimore, MD",
         "region": "Maryland"
       },
@@ -158,7 +158,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:48:04.750516Z",
+      "generated_at": "2026-12-05T02:54:23.653985Z",
       "name": "Compass Rd (Middle River)",
       "place": {
         "country": "US",
@@ -252,7 +252,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:48:49.204433Z",
+      "generated_at": "2026-12-05T02:55:03.927033Z",
       "name": "Pulaski Hwy (Rosedale)",
       "place": {
         "country": "US",
@@ -338,7 +338,7 @@
         }
       },
       "cheapest": {},
-      "count": 50,
+      "count": 51,
       "degraded": false,
       "fuels": [
         "regular",
@@ -346,7 +346,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:50:37.359981Z",
+      "generated_at": "2026-12-05T02:55:44.597176Z",
       "name": "Belair Rd (Hamilton)",
       "place": {
         "country": "US",
@@ -440,7 +440,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:51:42.897151Z",
+      "generated_at": "2026-12-05T02:56:25.801354Z",
       "name": "Rockville, MD",
       "place": {
         "country": "US",
@@ -534,13 +534,13 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:52:20.046525Z",
+      "generated_at": "2026-12-05T02:57:10.839241Z",
       "name": "Silver Spring, MD",
       "place": {
         "country": "US",
         "display_name": "20910, Montgomery County, Maryland, United States",
-        "lat": 38.9972577,
-        "lon": -77.0271622,
+        "lat": 38.9972673,
+        "lon": -77.0271486,
         "query": "20910",
         "region": "Maryland"
       },
@@ -628,7 +628,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:53:05.879400Z",
+      "generated_at": "2026-12-05T02:57:41.817595Z",
       "name": "Bethesda, MD",
       "place": {
         "country": "US",
@@ -722,7 +722,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:53:54.240813Z",
+      "generated_at": "2026-12-05T02:58:10.560895Z",
       "name": "Columbia, MD",
       "place": {
         "country": "US",
@@ -816,7 +816,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:55:33.058880Z",
+      "generated_at": "2026-12-05T02:58:47.530507Z",
       "name": "Baltimore, MD",
       "place": {
         "country": "US",
@@ -910,7 +910,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:56:14.113938Z",
+      "generated_at": "2026-12-05T02:59:16.744941Z",
       "name": "Annapolis, MD",
       "place": {
         "country": "US",
@@ -1004,7 +1004,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-04T20:57:41.507641Z",
+      "generated_at": "2026-12-05T02:59:46.165492Z",
       "name": "Frederick, MD",
       "place": {
         "country": "US",
