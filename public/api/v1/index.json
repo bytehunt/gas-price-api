@@ -14,7 +14,7 @@
     "regular": "Regular",
     "unl88": "UNL88 (E15)"
   },
-  "generated_at": "2026-12-06T02:19:25.089537+00:00",
+  "generated_at": "2026-12-06T11:50:12.793889+00:00",
   "location_count": 11,
   "locations": [
     {
@@ -28,7 +28,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:19:26.708847Z",
+      "generated_at": "2026-12-06T11:50:14.329376Z",
       "name": "Mulberry St (Downtown Baltimore)",
       "place": {
         "country": "US",
@@ -86,7 +86,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:20:09.964988Z",
+      "generated_at": "2026-12-06T11:50:57.384883Z",
       "name": "Compass Rd (Middle River)",
       "place": {
         "country": "US",
@@ -144,7 +144,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:20:56.241427Z",
+      "generated_at": "2026-12-06T11:52:21.199200Z",
       "name": "Pulaski Hwy (Rosedale)",
       "place": {
         "country": "US",
@@ -202,7 +202,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:22:16.406950Z",
+      "generated_at": "2026-12-06T11:52:57.098259Z",
       "name": "Belair Rd (Hamilton)",
       "place": {
         "country": "US",
@@ -260,7 +260,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:25:27.781583Z",
+      "generated_at": "2026-12-06T11:53:39.547624Z",
       "name": "Rockville, MD",
       "place": {
         "country": "US",
@@ -318,13 +318,13 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:27:00.490118Z",
+      "generated_at": "2026-12-06T11:54:25.096565Z",
       "name": "Silver Spring, MD",
       "place": {
         "country": "US",
         "display_name": "20910, Montgomery County, Maryland, United States",
-        "lat": 38.9972577,
-        "lon": -77.0271622,
+        "lat": 38.997262,
+        "lon": -77.0271707,
         "query": "20910",
         "region": "Maryland"
       },
@@ -376,7 +376,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:27:43.180797Z",
+      "generated_at": "2026-12-06T11:55:36.663262Z",
       "name": "Bethesda, MD",
       "place": {
         "country": "US",
@@ -434,7 +434,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:28:16.470399Z",
+      "generated_at": "2026-12-06T11:56:18.569115Z",
       "name": "Columbia, MD",
       "place": {
         "country": "US",
@@ -492,7 +492,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:29:55.775881Z",
+      "generated_at": "2026-12-06T11:57:01.975959Z",
       "name": "Baltimore, MD",
       "place": {
         "country": "US",
@@ -550,7 +550,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:31:10.164555Z",
+      "generated_at": "2026-12-06T11:57:41.418696Z",
       "name": "Annapolis, MD",
       "place": {
         "country": "US",
@@ -608,7 +608,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-06T02:33:08.465014Z",
+      "generated_at": "2026-12-06T11:59:13.281200Z",
       "name": "Frederick, MD",
       "place": {
         "country": "US",
