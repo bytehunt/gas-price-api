@@ -9,7 +9,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-07T02:36:48.339711Z",
+  "generated_at": "2026-12-07T13:21:45.650540Z",
   "name": "Silver Spring, MD",
   "notes": [
     "aaa: https://gasprices.aaa.com/?state=MD -> HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
@@ -18,8 +18,8 @@
   "place": {
     "country": "US",
     "display_name": "20910, Montgomery County, Maryland, United States",
-    "lat": 38.9972577,
-    "lon": -77.0271622,
+    "lat": 38.9972631,
+    "lon": -77.0271485,
     "query": "20910",
     "region": "Maryland"
   },
