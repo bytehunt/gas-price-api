@@ -13,7 +13,9 @@
   "name": "Mulberry St (Downtown Baltimore)",
   "notes": [
     "aaa: https://gasprices.aaa.com/?state=MD -> HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
-    "no per-station prices for this area; station locations plus area averages"
+    "no per-station prices for this area; station locations plus area averages",
+    "overpass: all overpass endpoints failed: https://overpass.private.coffee/api/interpreter -> non-JSON response ('<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\n    \"http://www.w3.org/T')",
+    "aaa: https://gasprices.aaa.com/?state=MD -> HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
   ],
   "place": {
     "country": "US",
@@ -37,7 +39,8 @@
   "sources": [
     "overpass"
   ],
-  "stale": false,
+  "stale": true,
+  "stale_as_of": "2026-12-09T20:52:09.468748+00:00",
   "station_prices": false,
   "stations": [
     {

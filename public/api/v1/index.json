@@ -5,7 +5,9 @@
     "location": "api/v1/locations/{slug}.json",
     "summary": "api/v1/summary.json"
   },
-  "failures": [],
+  "failures": [
+    "mulberry-st-baltimore: lost all stations, served stale"
+  ],
   "fuels": {
     "diesel": "Diesel",
     "e85": "E85",
@@ -14,7 +16,7 @@
     "regular": "Regular",
     "unl88": "UNL88 (E15)"
   },
-  "generated_at": "2026-12-09T05:40:33.977381+00:00",
+  "generated_at": "2026-12-09T20:52:09.468748+00:00",
   "location_count": 11,
   "locations": [
     {
@@ -40,7 +42,7 @@
       },
       "radius_mi": 3.0,
       "slug": "mulberry-st-baltimore",
-      "stale": false,
+      "stale": true,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -86,7 +88,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:41:18.423073Z",
+      "generated_at": "2026-12-09T20:53:15.474227Z",
       "name": "Compass Rd (Middle River)",
       "place": {
         "country": "US",
@@ -144,7 +146,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:41:53.213195Z",
+      "generated_at": "2026-12-09T20:53:57.667304Z",
       "name": "Pulaski Hwy (Rosedale)",
       "place": {
         "country": "US",
@@ -202,7 +204,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:43:19.227139Z",
+      "generated_at": "2026-12-09T20:54:34.737615Z",
       "name": "Belair Rd (Hamilton)",
       "place": {
         "country": "US",
@@ -260,7 +262,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:44:04.488192Z",
+      "generated_at": "2026-12-09T20:55:21.592515Z",
       "name": "Rockville, MD",
       "place": {
         "country": "US",
@@ -318,13 +320,13 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:44:36.547327Z",
+      "generated_at": "2026-12-09T20:56:12.069016Z",
       "name": "Silver Spring, MD",
       "place": {
         "country": "US",
         "display_name": "20910, Montgomery County, Maryland, United States",
-        "lat": 38.9972673,
-        "lon": -77.0271486,
+        "lat": 38.9972631,
+        "lon": -77.0271485,
         "query": "20910",
         "region": "Maryland"
       },
@@ -376,7 +378,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:46:01.972080Z",
+      "generated_at": "2026-12-09T20:56:57.231490Z",
       "name": "Bethesda, MD",
       "place": {
         "country": "US",
@@ -434,7 +436,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:47:28.325975Z",
+      "generated_at": "2026-12-09T20:57:50.180158Z",
       "name": "Columbia, MD",
       "place": {
         "country": "US",
@@ -492,7 +494,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:48:09.373296Z",
+      "generated_at": "2026-12-09T20:59:13.978119Z",
       "name": "Baltimore, MD",
       "place": {
         "country": "US",
@@ -550,7 +552,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:48:57.020453Z",
+      "generated_at": "2026-12-09T21:00:03.669596Z",
       "name": "Annapolis, MD",
       "place": {
         "country": "US",
@@ -608,7 +610,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-09T05:49:35.074035Z",
+      "generated_at": "2026-12-09T21:00:53.907964Z",
       "name": "Frederick, MD",
       "place": {
         "country": "US",
