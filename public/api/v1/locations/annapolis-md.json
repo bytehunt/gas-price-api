@@ -1,18 +1,53 @@
 {
-  "benchmark": null,
+  "benchmark": {
+    "area": "Annapolis",
+    "as_of": "2026-12-12T00:00:00Z",
+    "month_ago": {
+      "diesel": 6.109,
+      "midgrade": 4.465,
+      "premium": 4.769,
+      "regular": 3.789
+    },
+    "prices": {
+      "diesel": 5.453,
+      "midgrade": 4.016,
+      "premium": 4.28,
+      "regular": 3.354
+    },
+    "scope": "metro",
+    "source": "aaa",
+    "url": "https://gasprices.aaa.com/?state=MD",
+    "week_ago": {
+      "diesel": 5.606,
+      "midgrade": 4.044,
+      "premium": 4.335,
+      "regular": 3.434
+    },
+    "year_ago": {
+      "diesel": 3.72,
+      "midgrade": 3.45,
+      "premium": 3.718,
+      "regular": 2.817
+    },
+    "yesterday": {
+      "diesel": 5.517,
+      "midgrade": 4.045,
+      "premium": 4.305,
+      "regular": 3.372
+    }
+  },
   "cheapest": {},
   "count": 25,
-  "degraded": true,
+  "degraded": false,
   "fuels": [
     "regular",
     "midgrade",
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-11T23:31:45.329476Z",
+  "generated_at": "2026-12-12T14:51:20.791020Z",
   "name": "Annapolis, MD",
   "notes": [
-    "aaa: https://gasprices.aaa.com/?state=MD -> HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
     "no per-station prices for this area; station locations plus area averages"
   ],
   "place": {
@@ -24,9 +59,9 @@
     "region": "Maryland"
   },
   "price_coverage": {
-    "area_level": false,
+    "area_level": true,
     "detail": "US per-station prices are a licensed commercial product (OPIS, GasBuddy Business), not public data, so no free provider can supply them. Station locations are complete; prices here are area averages.",
-    "price_source": null,
+    "price_source": "aaa",
     "reason": "no_free_source",
     "station_level": false,
     "station_source": "overpass"
@@ -35,7 +70,8 @@
   "schema_version": "1",
   "slug": "annapolis-md",
   "sources": [
-    "overpass"
+    "overpass",
+    "aaa"
   ],
   "stale": false,
   "station_prices": false,

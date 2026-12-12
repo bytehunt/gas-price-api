@@ -1,12 +1,45 @@
 {
-  "cheapest_area_average_by_fuel": {},
+  "cheapest_area_average_by_fuel": {
+    "diesel": {
+      "area": "Baltimore",
+      "location": "Mulberry St (Downtown Baltimore)",
+      "location_slug": "mulberry-st-baltimore",
+      "price": 5.444,
+      "scope": "metro",
+      "source": "aaa"
+    },
+    "midgrade": {
+      "area": "Baltimore",
+      "location": "Mulberry St (Downtown Baltimore)",
+      "location_slug": "mulberry-st-baltimore",
+      "price": 3.897,
+      "scope": "metro",
+      "source": "aaa"
+    },
+    "premium": {
+      "area": "Frederick",
+      "location": "Frederick, MD",
+      "location_slug": "frederick-md",
+      "price": 4.158,
+      "scope": "metro",
+      "source": "aaa"
+    },
+    "regular": {
+      "area": "Baltimore",
+      "location": "Mulberry St (Downtown Baltimore)",
+      "location_slug": "mulberry-st-baltimore",
+      "price": 3.321,
+      "scope": "metro",
+      "source": "aaa"
+    }
+  },
   "cheapest_by_fuel": {},
-  "generated_at": "2026-12-11T23:23:54.570399+00:00",
+  "generated_at": "2026-12-12T14:45:09.504959+00:00",
   "locations": [
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Baltimore",
+      "area_average_regular": 3.321,
+      "degraded": false,
       "name": "Mulberry St (Downtown Baltimore)",
       "regular": null,
       "slug": "mulberry-st-baltimore",
@@ -14,9 +47,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Baltimore",
+      "area_average_regular": 3.321,
+      "degraded": false,
       "name": "Compass Rd (Middle River)",
       "regular": null,
       "slug": "compass-rd-middle-river",
@@ -24,9 +57,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Baltimore",
+      "area_average_regular": 3.321,
+      "degraded": false,
       "name": "Pulaski Hwy (Rosedale)",
       "regular": null,
       "slug": "pulaski-hwy-rosedale",
@@ -34,9 +67,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Baltimore",
+      "area_average_regular": 3.321,
+      "degraded": false,
       "name": "Belair Rd (Hamilton)",
       "regular": null,
       "slug": "belair-rd-baltimore",
@@ -44,9 +77,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Washington (MD only)",
+      "area_average_regular": 3.467,
+      "degraded": false,
       "name": "Rockville, MD",
       "regular": null,
       "slug": "rockville-md",
@@ -54,9 +87,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Washington (MD only)",
+      "area_average_regular": 3.467,
+      "degraded": false,
       "name": "Silver Spring, MD",
       "regular": null,
       "slug": "silver-spring-md",
@@ -64,9 +97,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Washington (MD only)",
+      "area_average_regular": 3.467,
+      "degraded": false,
       "name": "Bethesda, MD",
       "regular": null,
       "slug": "bethesda-md",
@@ -74,9 +107,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Baltimore",
+      "area_average_regular": 3.321,
+      "degraded": false,
       "name": "Columbia, MD",
       "regular": null,
       "slug": "columbia-md",
@@ -84,9 +117,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Baltimore",
+      "area_average_regular": 3.321,
+      "degraded": false,
       "name": "Baltimore, MD",
       "regular": null,
       "slug": "baltimore-md",
@@ -94,9 +127,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Annapolis",
+      "area_average_regular": 3.354,
+      "degraded": false,
       "name": "Annapolis, MD",
       "regular": null,
       "slug": "annapolis-md",
@@ -104,9 +137,9 @@
       "station_prices": false
     },
     {
-      "area": null,
-      "area_average_regular": null,
-      "degraded": true,
+      "area": "Frederick",
+      "area_average_regular": 3.364,
+      "degraded": false,
       "name": "Frederick, MD",
       "regular": null,
       "slug": "frederick-md",

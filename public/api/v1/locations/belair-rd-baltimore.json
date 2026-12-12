@@ -1,18 +1,53 @@
 {
-  "benchmark": null,
+  "benchmark": {
+    "area": "Baltimore",
+    "as_of": "2026-12-12T00:00:00Z",
+    "month_ago": {
+      "diesel": 6.091,
+      "midgrade": 4.379,
+      "premium": 4.683,
+      "regular": 3.781
+    },
+    "prices": {
+      "diesel": 5.444,
+      "midgrade": 3.897,
+      "premium": 4.209,
+      "regular": 3.321
+    },
+    "scope": "metro",
+    "source": "aaa",
+    "url": "https://gasprices.aaa.com/?state=MD",
+    "week_ago": {
+      "diesel": 5.592,
+      "midgrade": 3.988,
+      "premium": 4.305,
+      "regular": 3.415
+    },
+    "year_ago": {
+      "diesel": 3.696,
+      "midgrade": 3.343,
+      "premium": 3.617,
+      "regular": 2.805
+    },
+    "yesterday": {
+      "diesel": 5.507,
+      "midgrade": 3.941,
+      "premium": 4.235,
+      "regular": 3.345
+    }
+  },
   "cheapest": {},
   "count": 51,
-  "degraded": true,
+  "degraded": false,
   "fuels": [
     "regular",
     "midgrade",
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-11T23:26:55.555929Z",
+  "generated_at": "2026-12-12T14:47:14.007259Z",
   "name": "Belair Rd (Hamilton)",
   "notes": [
-    "aaa: https://gasprices.aaa.com/?state=MD -> HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
     "no per-station prices for this area; station locations plus area averages"
   ],
   "place": {
@@ -24,9 +59,9 @@
     "region": "Maryland"
   },
   "price_coverage": {
-    "area_level": false,
+    "area_level": true,
     "detail": "US per-station prices are a licensed commercial product (OPIS, GasBuddy Business), not public data, so no free provider can supply them. Station locations are complete; prices here are area averages.",
-    "price_source": null,
+    "price_source": "aaa",
     "reason": "no_free_source",
     "station_level": false,
     "station_source": "overpass"
@@ -35,7 +70,8 @@
   "schema_version": "1",
   "slug": "belair-rd-baltimore",
   "sources": [
-    "overpass"
+    "overpass",
+    "aaa"
   ],
   "stale": false,
   "station_prices": false,
