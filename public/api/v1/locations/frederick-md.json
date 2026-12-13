@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Frederick",
-    "as_of": "2026-12-12T00:00:00Z",
+    "as_of": "2026-12-13T00:00:00Z",
     "month_ago": {
-      "diesel": 6.097,
-      "midgrade": 4.353,
-      "premium": 4.693,
-      "regular": 3.834
+      "diesel": 6.076,
+      "midgrade": 4.345,
+      "premium": 4.678,
+      "regular": 3.809
     },
     "prices": {
-      "diesel": 5.452,
-      "midgrade": 3.899,
+      "diesel": 5.436,
+      "midgrade": 3.867,
       "premium": 4.158,
-      "regular": 3.364
+      "regular": 3.352
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.624,
-      "midgrade": 3.928,
-      "premium": 4.283,
-      "regular": 3.455
+      "diesel": 5.622,
+      "midgrade": 3.916,
+      "premium": 4.284,
+      "regular": 3.453
     },
     "year_ago": {
-      "diesel": 3.79,
-      "midgrade": 3.358,
-      "premium": 3.723,
-      "regular": 2.902
+      "diesel": 3.786,
+      "midgrade": 3.339,
+      "premium": 3.698,
+      "regular": 2.894
     },
     "yesterday": {
-      "diesel": 5.502,
-      "midgrade": 3.914,
-      "premium": 4.201,
-      "regular": 3.377
+      "diesel": 5.452,
+      "midgrade": 3.899,
+      "premium": 4.158,
+      "regular": 3.364
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-13T06:06:01.085201Z",
+  "generated_at": "2026-12-13T21:38:54.964872Z",
   "name": "Frederick, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
