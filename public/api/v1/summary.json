@@ -34,7 +34,7 @@
     }
   },
   "cheapest_by_fuel": {},
-  "generated_at": "2026-12-15T12:00:15.189685+00:00",
+  "generated_at": "2026-12-16T05:55:32.702607+00:00",
   "locations": [
     {
       "area": "Baltimore",
@@ -73,7 +73,7 @@
       "name": "Belair Rd (Hamilton)",
       "regular": null,
       "slug": "belair-rd-baltimore",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -83,7 +83,7 @@
       "name": "Rockville, MD",
       "regular": null,
       "slug": "rockville-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
@@ -133,7 +133,7 @@
       "name": "Annapolis, MD",
       "regular": null,
       "slug": "annapolis-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
