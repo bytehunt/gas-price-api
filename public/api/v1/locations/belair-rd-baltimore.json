@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Baltimore",
-    "as_of": "2026-12-15T00:00:00Z",
+    "as_of": "2026-12-16T00:00:00Z",
     "month_ago": {
-      "diesel": 6.038,
-      "midgrade": 4.334,
-      "premium": 4.636,
-      "regular": 3.743
+      "diesel": 6.025,
+      "midgrade": 4.321,
+      "premium": 4.62,
+      "regular": 3.738
     },
     "prices": {
-      "diesel": 5.414,
-      "midgrade": 3.846,
-      "premium": 4.162,
-      "regular": 3.294
+      "diesel": 5.391,
+      "midgrade": 3.824,
+      "premium": 4.148,
+      "regular": 3.267
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.564,
-      "midgrade": 3.963,
-      "premium": 4.283,
-      "regular": 3.402
+      "diesel": 5.562,
+      "midgrade": 3.959,
+      "premium": 4.281,
+      "regular": 3.396
     },
     "year_ago": {
-      "diesel": 3.688,
-      "midgrade": 3.327,
-      "premium": 3.604,
-      "regular": 2.788
+      "diesel": 3.68,
+      "midgrade": 3.315,
+      "premium": 3.603,
+      "regular": 2.799
     },
     "yesterday": {
-      "diesel": 5.429,
-      "midgrade": 3.848,
-      "premium": 4.173,
-      "regular": 3.302
+      "diesel": 5.414,
+      "midgrade": 3.846,
+      "premium": 4.162,
+      "regular": 3.294
     }
   },
   "cheapest": {},
@@ -45,11 +45,10 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-15T12:04:49.440871Z",
+  "generated_at": "2026-12-16T17:13:11.859978Z",
   "name": "Belair Rd (Hamilton)",
   "notes": [
-    "no per-station prices for this area; station locations plus area averages",
-    "overpass: all overpass endpoints failed: https://overpass.private.coffee/api/interpreter -> non-JSON response ('<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\n    \"http://www.w3.org/T')"
+    "no per-station prices for this area; station locations plus area averages"
   ],
   "place": {
     "country": "US",
@@ -74,8 +73,7 @@
     "overpass",
     "aaa"
   ],
-  "stale": true,
-  "stale_as_of": "2026-12-16T05:55:32.702607+00:00",
+  "stale": false,
   "station_prices": false,
   "stations": [
     {

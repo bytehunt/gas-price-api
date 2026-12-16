@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Annapolis",
-    "as_of": "2026-12-15T00:00:00Z",
+    "as_of": "2026-12-16T00:00:00Z",
     "month_ago": {
-      "diesel": 6.038,
-      "midgrade": 4.4,
-      "premium": 4.684,
-      "regular": 3.753
+      "diesel": 6.029,
+      "midgrade": 4.372,
+      "premium": 4.661,
+      "regular": 3.748
     },
     "prices": {
-      "diesel": 5.416,
-      "midgrade": 3.986,
-      "premium": 4.274,
-      "regular": 3.328
+      "diesel": 5.395,
+      "midgrade": 3.919,
+      "premium": 4.233,
+      "regular": 3.301
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.586,
-      "midgrade": 4.059,
-      "premium": 4.329,
-      "regular": 3.426
+      "diesel": 5.572,
+      "midgrade": 4.056,
+      "premium": 4.342,
+      "regular": 3.421
     },
     "year_ago": {
-      "diesel": 3.704,
-      "midgrade": 3.431,
-      "premium": 3.694,
-      "regular": 2.8
+      "diesel": 3.698,
+      "midgrade": 3.436,
+      "premium": 3.692,
+      "regular": 2.812
     },
     "yesterday": {
-      "diesel": 5.447,
-      "midgrade": 3.962,
-      "premium": 4.272,
-      "regular": 3.331
+      "diesel": 5.416,
+      "midgrade": 3.986,
+      "premium": 4.274,
+      "regular": 3.328
     }
   },
   "cheapest": {},
@@ -45,11 +45,10 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-15T12:09:10.723775Z",
+  "generated_at": "2026-12-16T17:19:26.917985Z",
   "name": "Annapolis, MD",
   "notes": [
-    "no per-station prices for this area; station locations plus area averages",
-    "overpass: all overpass endpoints failed: https://overpass.private.coffee/api/interpreter -> non-JSON response ('<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\n    \"http://www.w3.org/T')"
+    "no per-station prices for this area; station locations plus area averages"
   ],
   "place": {
     "country": "US",
@@ -74,8 +73,7 @@
     "overpass",
     "aaa"
   ],
-  "stale": true,
-  "stale_as_of": "2026-12-16T05:55:32.702607+00:00",
+  "stale": false,
   "station_prices": false,
   "stations": [
     {
