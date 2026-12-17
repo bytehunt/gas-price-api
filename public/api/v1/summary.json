@@ -10,8 +10,8 @@
     },
     "midgrade": {
       "area": "Baltimore",
-      "location": "Compass Rd (Middle River)",
-      "location_slug": "compass-rd-middle-river",
+      "location": "Mulberry St (Downtown Baltimore)",
+      "location_slug": "mulberry-st-baltimore",
       "price": 3.785,
       "scope": "metro",
       "source": "aaa"
@@ -26,24 +26,24 @@
     },
     "regular": {
       "area": "Baltimore",
-      "location": "Compass Rd (Middle River)",
-      "location_slug": "compass-rd-middle-river",
+      "location": "Mulberry St (Downtown Baltimore)",
+      "location_slug": "mulberry-st-baltimore",
       "price": 3.246,
       "scope": "metro",
       "source": "aaa"
     }
   },
   "cheapest_by_fuel": {},
-  "generated_at": "2026-12-17T12:57:48.554482+00:00",
+  "generated_at": "2026-12-17T19:43:56.453331+00:00",
   "locations": [
     {
       "area": "Baltimore",
-      "area_average_regular": 3.267,
+      "area_average_regular": 3.246,
       "degraded": false,
       "name": "Mulberry St (Downtown Baltimore)",
       "regular": null,
       "slug": "mulberry-st-baltimore",
-      "stale": true,
+      "stale": false,
       "station_prices": false
     },
     {
@@ -58,12 +58,12 @@
     },
     {
       "area": "Baltimore",
-      "area_average_regular": 3.267,
+      "area_average_regular": 3.246,
       "degraded": false,
       "name": "Pulaski Hwy (Rosedale)",
       "regular": null,
       "slug": "pulaski-hwy-rosedale",
-      "stale": true,
+      "stale": false,
       "station_prices": false
     },
     {
