@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Washington (MD only)",
-    "as_of": "2026-12-19T00:00:00Z",
+    "as_of": "2026-12-20T00:00:00Z",
     "month_ago": {
-      "diesel": 6.105,
-      "midgrade": 4.467,
-      "premium": 4.822,
-      "regular": 3.816
+      "diesel": 6.085,
+      "midgrade": 4.461,
+      "premium": 4.8,
+      "regular": 3.799
     },
     "prices": {
-      "diesel": 5.462,
-      "midgrade": 4.051,
-      "premium": 4.397,
-      "regular": 3.385
+      "diesel": 5.442,
+      "midgrade": 4.064,
+      "premium": 4.375,
+      "regular": 3.386
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.623,
-      "midgrade": 4.171,
-      "premium": 4.466,
-      "regular": 3.467
+      "diesel": 5.6,
+      "midgrade": 4.114,
+      "premium": 4.451,
+      "regular": 3.452
     },
     "year_ago": {
-      "diesel": 3.767,
-      "midgrade": 3.548,
+      "diesel": 3.758,
+      "midgrade": 3.516,
       "premium": 3.855,
-      "regular": 2.921
+      "regular": 2.902
     },
     "yesterday": {
-      "diesel": 5.489,
-      "midgrade": 4.034,
-      "premium": 4.391,
-      "regular": 3.377
+      "diesel": 5.462,
+      "midgrade": 4.051,
+      "premium": 4.397,
+      "regular": 3.385
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-20T04:59:01.938523Z",
+  "generated_at": "2026-12-20T12:11:46.952503Z",
   "name": "Silver Spring, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"

@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Frederick",
-    "as_of": "2026-12-19T00:00:00Z",
+    "as_of": "2026-12-20T00:00:00Z",
     "month_ago": {
-      "diesel": 6.026,
-      "midgrade": 4.207,
-      "premium": 4.585,
-      "regular": 3.741
+      "diesel": 5.992,
+      "midgrade": 4.178,
+      "premium": 4.579,
+      "regular": 3.727
     },
     "prices": {
-      "diesel": 5.326,
-      "midgrade": 3.74,
-      "premium": 4.118,
+      "diesel": 5.322,
+      "midgrade": 3.754,
+      "premium": 4.093,
       "regular": 3.28
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.452,
-      "midgrade": 3.899,
+      "diesel": 5.436,
+      "midgrade": 3.867,
       "premium": 4.158,
-      "regular": 3.364
+      "regular": 3.352
     },
     "year_ago": {
-      "diesel": 3.748,
-      "midgrade": 3.332,
-      "premium": 3.672,
-      "regular": 2.861
+      "diesel": 3.728,
+      "midgrade": 3.286,
+      "premium": 3.638,
+      "regular": 2.837
     },
     "yesterday": {
-      "diesel": 5.333,
-      "midgrade": 3.745,
-      "premium": 4.096,
-      "regular": 3.283
+      "diesel": 5.326,
+      "midgrade": 3.74,
+      "premium": 4.118,
+      "regular": 3.28
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-20T05:01:55.954075Z",
+  "generated_at": "2026-12-20T12:14:26.578792Z",
   "name": "Frederick, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -375,8 +375,8 @@
       "cash_prices": {},
       "distance_mi": 1.35,
       "id": "osm:way/158406215",
-      "lat": 39.4082758,
-      "lon": -77.3893589,
+      "lat": 39.408294,
+      "lon": -77.3893216,
       "name": "BP",
       "prices": {},
       "rating": null,
@@ -615,10 +615,10 @@
       },
       "brand": "Valero",
       "cash_prices": {},
-      "distance_mi": 1.99,
+      "distance_mi": 1.98,
       "id": "osm:way/368213047",
-      "lat": 39.3871435,
-      "lon": -77.4097496,
+      "lat": 39.3871455,
+      "lon": -77.4097687,
       "name": "Valero",
       "prices": {},
       "rating": null,

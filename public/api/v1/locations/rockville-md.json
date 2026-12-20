@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Washington (MD only)",
-    "as_of": "2026-12-19T00:00:00Z",
+    "as_of": "2026-12-20T00:00:00Z",
     "month_ago": {
-      "diesel": 6.105,
-      "midgrade": 4.467,
-      "premium": 4.822,
-      "regular": 3.816
+      "diesel": 6.085,
+      "midgrade": 4.461,
+      "premium": 4.8,
+      "regular": 3.799
     },
     "prices": {
-      "diesel": 5.462,
-      "midgrade": 4.051,
-      "premium": 4.397,
-      "regular": 3.385
+      "diesel": 5.442,
+      "midgrade": 4.064,
+      "premium": 4.375,
+      "regular": 3.386
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.623,
-      "midgrade": 4.171,
-      "premium": 4.466,
-      "regular": 3.467
+      "diesel": 5.6,
+      "midgrade": 4.114,
+      "premium": 4.451,
+      "regular": 3.452
     },
     "year_ago": {
-      "diesel": 3.767,
-      "midgrade": 3.548,
+      "diesel": 3.758,
+      "midgrade": 3.516,
       "premium": 3.855,
-      "regular": 2.921
+      "regular": 2.902
     },
     "yesterday": {
-      "diesel": 5.489,
-      "midgrade": 4.034,
-      "premium": 4.391,
-      "regular": 3.377
+      "diesel": 5.462,
+      "midgrade": 4.051,
+      "premium": 4.397,
+      "regular": 3.385
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-20T04:58:35.038625Z",
+  "generated_at": "2026-12-20T12:11:25.864047Z",
   "name": "Rockville, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -122,12 +122,12 @@
     },
     {
       "address": {
-        "city": "Rockville",
+        "city": null,
         "country": null,
-        "line1": "510 Hungerford Drive",
+        "line1": null,
         "line2": null,
-        "postal_code": "20850",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
       "brand": null,
       "cash_prices": {},
@@ -518,12 +518,12 @@
     },
     {
       "address": {
-        "city": "Rockville",
+        "city": null,
         "country": null,
-        "line1": "12151 Rockville Pike",
+        "line1": null,
         "line2": null,
-        "postal_code": "20852",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
       "brand": "Shell",
       "cash_prices": {},
@@ -551,8 +551,8 @@
       "cash_prices": {},
       "distance_mi": 2.37,
       "id": "osm:node/1334712218",
-      "lat": 39.1146789,
-      "lon": -77.1640435,
+      "lat": 39.1147211,
+      "lon": -77.1640481,
       "name": "Frederick Road Marathon",
       "prices": {},
       "rating": null,
@@ -562,12 +562,12 @@
     },
     {
       "address": {
-        "city": "Rockville",
+        "city": null,
         "country": null,
-        "line1": "5500 Norbeck Road",
+        "line1": null,
         "line2": null,
-        "postal_code": "20853",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
       "brand": "Exxon",
       "cash_prices": {},
@@ -593,10 +593,10 @@
       },
       "brand": "7-Eleven",
       "cash_prices": {},
-      "distance_mi": 2.46,
+      "distance_mi": 2.45,
       "id": "osm:node/1656092888",
-      "lat": 39.1156615,
-      "lon": -77.1655651,
+      "lat": 39.1155664,
+      "lon": -77.1656811,
       "name": "7-Eleven",
       "prices": {},
       "rating": null,
