@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-19T23:58:28.875779Z",
+  "generated_at": "2026-12-20T04:59:31.474025Z",
   "name": "Bethesda, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -144,12 +144,12 @@
     },
     {
       "address": {
-        "city": "Chevy Chase",
+        "city": null,
         "country": null,
-        "line1": "4972 Bradley Boulevard",
+        "line1": null,
         "line2": null,
-        "postal_code": "20815",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
       "brand": "Liberty",
       "cash_prices": {},
@@ -364,12 +364,12 @@
     },
     {
       "address": {
-        "city": "Chevy Chase",
+        "city": null,
         "country": null,
-        "line1": "8550 Connecticut Avenue",
+        "line1": null,
         "line2": null,
-        "postal_code": "20815",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
       "brand": "Liberty",
       "cash_prices": {},
@@ -386,12 +386,12 @@
     },
     {
       "address": {
-        "city": "Chevy Chase",
+        "city": null,
         "country": null,
-        "line1": "8505 Connecticut Avenue",
+        "line1": null,
         "line2": null,
-        "postal_code": "20815",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
       "brand": "Citgo",
       "cash_prices": {},
@@ -405,6 +405,28 @@
       "ratings_count": null,
       "source": "overpass",
       "url": "https://www.openstreetmap.org/way/112432464"
+    },
+    {
+      "address": {
+        "city": null,
+        "country": null,
+        "line1": null,
+        "line2": null,
+        "postal_code": null,
+        "region": null
+      },
+      "brand": null,
+      "cash_prices": {},
+      "distance_mi": 2.67,
+      "id": "osm:node/4063988103",
+      "lat": 38.9949083,
+      "lon": -77.0768797,
+      "name": "Unnamed fuel station",
+      "prices": {},
+      "rating": null,
+      "ratings_count": null,
+      "source": "overpass",
+      "url": "https://www.openstreetmap.org/node/4063988103"
     },
     {
       "address": {
@@ -603,28 +625,6 @@
       "ratings_count": null,
       "source": "overpass",
       "url": "https://www.openstreetmap.org/node/841462619"
-    },
-    {
-      "address": {
-        "city": "Washington",
-        "country": null,
-        "line1": "4940 Connecticut Avenue Northwest",
-        "line2": null,
-        "postal_code": "20008",
-        "region": "DC"
-      },
-      "brand": "Shell",
-      "cash_prices": {},
-      "distance_mi": 3.42,
-      "id": "osm:way/48208222",
-      "lat": 38.9544862,
-      "lon": -77.0698611,
-      "name": "Shell",
-      "prices": {},
-      "rating": null,
-      "ratings_count": null,
-      "source": "overpass",
-      "url": "https://www.openstreetmap.org/way/48208222"
     }
   ],
   "stats": {

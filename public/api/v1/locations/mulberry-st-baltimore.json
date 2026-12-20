@@ -37,7 +37,7 @@
     }
   },
   "cheapest": {},
-  "count": 60,
+  "count": 59,
   "degraded": false,
   "fuels": [
     "regular",
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-19T23:52:26.379739Z",
+  "generated_at": "2026-12-20T04:55:38.762981Z",
   "name": "Mulberry St (Downtown Baltimore)",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -166,14 +166,14 @@
     },
     {
       "address": {
-        "city": "Baltimore",
+        "city": null,
         "country": null,
-        "line1": "17 East Mount Royal Avenue",
+        "line1": null,
         "line2": null,
-        "postal_code": "21202",
-        "region": "MD"
+        "postal_code": null,
+        "region": null
       },
-      "brand": "Carroll",
+      "brand": "BP",
       "cash_prices": {},
       "distance_mi": 0.88,
       "id": "osm:node/499852086",
@@ -811,28 +811,6 @@
         "postal_code": null,
         "region": null
       },
-      "brand": "Carroll",
-      "cash_prices": {},
-      "distance_mi": 1.82,
-      "id": "osm:way/336351928",
-      "lat": 39.3183409,
-      "lon": -76.6098778,
-      "name": "Carroll Motor Fuels",
-      "prices": {},
-      "rating": null,
-      "ratings_count": null,
-      "source": "overpass",
-      "url": "https://www.openstreetmap.org/way/336351928"
-    },
-    {
-      "address": {
-        "city": null,
-        "country": null,
-        "line1": null,
-        "line2": null,
-        "postal_code": null,
-        "region": null
-      },
       "brand": "Citgo",
       "cash_prices": {},
       "distance_mi": 1.87,
@@ -1119,13 +1097,13 @@
         "postal_code": null,
         "region": null
       },
-      "brand": null,
+      "brand": "Crown",
       "cash_prices": {},
       "distance_mi": 2.48,
       "id": "osm:way/336348203",
       "lat": 39.3281669,
       "lon": -76.6089937,
-      "name": "Express Fuel",
+      "name": "Crown",
       "prices": {},
       "rating": null,
       "ratings_count": null,
@@ -1251,7 +1229,7 @@
         "postal_code": null,
         "region": null
       },
-      "brand": "Royal Farms",
+      "brand": null,
       "cash_prices": {},
       "distance_mi": 2.68,
       "id": "osm:way/296371501",

@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-20T00:01:48.711635Z",
+  "generated_at": "2026-12-20T05:01:55.954075Z",
   "name": "Frederick, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -375,8 +375,8 @@
       "cash_prices": {},
       "distance_mi": 1.35,
       "id": "osm:way/158406215",
-      "lat": 39.408294,
-      "lon": -77.3893216,
+      "lat": 39.4082758,
+      "lon": -77.3893589,
       "name": "BP",
       "prices": {},
       "rating": null,
@@ -615,10 +615,10 @@
       },
       "brand": "Valero",
       "cash_prices": {},
-      "distance_mi": 1.98,
+      "distance_mi": 1.99,
       "id": "osm:way/368213047",
-      "lat": 39.3871455,
-      "lon": -77.4097687,
+      "lat": 39.3871435,
+      "lon": -77.4097496,
       "name": "Valero",
       "prices": {},
       "rating": null,
