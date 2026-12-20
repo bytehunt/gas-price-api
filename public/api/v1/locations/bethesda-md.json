@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-20T12:12:18.724131Z",
+  "generated_at": "2026-12-20T17:24:00.070715Z",
   "name": "Bethesda, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -122,20 +122,20 @@
     },
     {
       "address": {
-        "city": null,
+        "city": "Bethesda",
         "country": null,
-        "line1": null,
+        "line1": "5001 Bradley Boulevard",
         "line2": null,
-        "postal_code": null,
-        "region": null
+        "postal_code": "20815-6558",
+        "region": "MD"
       },
-      "brand": "Liberty",
+      "brand": "Shell",
       "cash_prices": {},
       "distance_mi": 1.31,
       "id": "osm:node/479610913",
       "lat": 38.9782024,
       "lon": -77.0991976,
-      "name": "Liberty",
+      "name": "Shell",
       "prices": {},
       "rating": null,
       "ratings_count": null,
@@ -144,20 +144,20 @@
     },
     {
       "address": {
-        "city": null,
+        "city": "Chevy Chase",
         "country": null,
-        "line1": null,
+        "line1": "4972 Bradley Boulevard",
         "line2": null,
-        "postal_code": null,
-        "region": null
+        "postal_code": "20815",
+        "region": "MD"
       },
-      "brand": "Liberty",
+      "brand": "Exxon",
       "cash_prices": {},
       "distance_mi": 1.36,
       "id": "osm:way/117424675",
       "lat": 38.9776823,
       "lon": -77.0984557,
-      "name": "Liberty",
+      "name": "Exxon",
       "prices": {},
       "rating": null,
       "ratings_count": null,
@@ -364,12 +364,12 @@
     },
     {
       "address": {
-        "city": null,
+        "city": "Chevy Chase",
         "country": null,
-        "line1": null,
+        "line1": "8550 Connecticut Avenue",
         "line2": null,
-        "postal_code": null,
-        "region": null
+        "postal_code": "20815",
+        "region": "MD"
       },
       "brand": "Liberty",
       "cash_prices": {},
@@ -386,12 +386,12 @@
     },
     {
       "address": {
-        "city": null,
+        "city": "Chevy Chase",
         "country": null,
-        "line1": null,
+        "line1": "8505 Connecticut Avenue",
         "line2": null,
-        "postal_code": null,
-        "region": null
+        "postal_code": "20815",
+        "region": "MD"
       },
       "brand": "Citgo",
       "cash_prices": {},
@@ -405,28 +405,6 @@
       "ratings_count": null,
       "source": "overpass",
       "url": "https://www.openstreetmap.org/way/112432464"
-    },
-    {
-      "address": {
-        "city": null,
-        "country": null,
-        "line1": null,
-        "line2": null,
-        "postal_code": null,
-        "region": null
-      },
-      "brand": null,
-      "cash_prices": {},
-      "distance_mi": 2.67,
-      "id": "osm:node/4063988103",
-      "lat": 38.9949083,
-      "lon": -77.0768797,
-      "name": "Unnamed fuel station",
-      "prices": {},
-      "rating": null,
-      "ratings_count": null,
-      "source": "overpass",
-      "url": "https://www.openstreetmap.org/node/4063988103"
     },
     {
       "address": {
@@ -625,6 +603,28 @@
       "ratings_count": null,
       "source": "overpass",
       "url": "https://www.openstreetmap.org/node/841462619"
+    },
+    {
+      "address": {
+        "city": "Washington",
+        "country": null,
+        "line1": "4940 Connecticut Avenue Northwest",
+        "line2": null,
+        "postal_code": "20008",
+        "region": "DC"
+      },
+      "brand": "Shell",
+      "cash_prices": {},
+      "distance_mi": 3.42,
+      "id": "osm:way/48208222",
+      "lat": 38.9544862,
+      "lon": -77.0698611,
+      "name": "Shell",
+      "prices": {},
+      "rating": null,
+      "ratings_count": null,
+      "source": "overpass",
+      "url": "https://www.openstreetmap.org/way/48208222"
     }
   ],
   "stats": {

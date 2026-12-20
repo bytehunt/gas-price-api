@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-20T12:11:25.864047Z",
+  "generated_at": "2026-12-20T17:22:28.159779Z",
   "name": "Rockville, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -122,12 +122,12 @@
     },
     {
       "address": {
-        "city": null,
+        "city": "Rockville",
         "country": null,
-        "line1": null,
+        "line1": "510 Hungerford Drive",
         "line2": null,
-        "postal_code": null,
-        "region": null
+        "postal_code": "20850",
+        "region": "MD"
       },
       "brand": null,
       "cash_prices": {},
@@ -518,12 +518,12 @@
     },
     {
       "address": {
-        "city": null,
+        "city": "Rockville",
         "country": null,
-        "line1": null,
+        "line1": "12151 Rockville Pike",
         "line2": null,
-        "postal_code": null,
-        "region": null
+        "postal_code": "20852",
+        "region": "MD"
       },
       "brand": "Shell",
       "cash_prices": {},
@@ -551,8 +551,8 @@
       "cash_prices": {},
       "distance_mi": 2.37,
       "id": "osm:node/1334712218",
-      "lat": 39.1147211,
-      "lon": -77.1640481,
+      "lat": 39.1146789,
+      "lon": -77.1640435,
       "name": "Frederick Road Marathon",
       "prices": {},
       "rating": null,
@@ -562,12 +562,12 @@
     },
     {
       "address": {
-        "city": null,
+        "city": "Rockville",
         "country": null,
-        "line1": null,
+        "line1": "5500 Norbeck Road",
         "line2": null,
-        "postal_code": null,
-        "region": null
+        "postal_code": "20853",
+        "region": "MD"
       },
       "brand": "Exxon",
       "cash_prices": {},
@@ -593,10 +593,10 @@
       },
       "brand": "7-Eleven",
       "cash_prices": {},
-      "distance_mi": 2.45,
+      "distance_mi": 2.46,
       "id": "osm:node/1656092888",
-      "lat": 39.1155664,
-      "lon": -77.1656811,
+      "lat": 39.1156615,
+      "lon": -77.1655651,
       "name": "7-Eleven",
       "prices": {},
       "rating": null,
