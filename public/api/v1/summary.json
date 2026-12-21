@@ -4,23 +4,23 @@
       "area": "Frederick",
       "location": "Frederick, MD",
       "location_slug": "frederick-md",
-      "price": 5.322,
+      "price": 5.31,
       "scope": "metro",
       "source": "aaa"
     },
     "midgrade": {
-      "area": "Frederick",
-      "location": "Frederick, MD",
-      "location_slug": "frederick-md",
-      "price": 3.754,
+      "area": "Baltimore",
+      "location": "Baltimore, MD",
+      "location_slug": "baltimore-md",
+      "price": 3.756,
       "scope": "metro",
       "source": "aaa"
     },
     "premium": {
-      "area": "Baltimore",
-      "location": "Mulberry St (Downtown Baltimore)",
-      "location_slug": "mulberry-st-baltimore",
-      "price": 4.084,
+      "area": "Frederick",
+      "location": "Frederick, MD",
+      "location_slug": "frederick-md",
+      "price": 4.061,
       "scope": "metro",
       "source": "aaa"
     },
@@ -34,7 +34,7 @@
     }
   },
   "cheapest_by_fuel": {},
-  "generated_at": "2026-12-21T05:33:28.915132+00:00",
+  "generated_at": "2026-12-21T15:08:58.196900+00:00",
   "locations": [
     {
       "area": "Baltimore",
@@ -78,7 +78,7 @@
     },
     {
       "area": "Washington (MD only)",
-      "area_average_regular": 3.386,
+      "area_average_regular": 3.369,
       "degraded": false,
       "name": "Rockville, MD",
       "regular": null,
@@ -88,7 +88,7 @@
     },
     {
       "area": "Washington (MD only)",
-      "area_average_regular": 3.386,
+      "area_average_regular": 3.369,
       "degraded": false,
       "name": "Silver Spring, MD",
       "regular": null,
@@ -98,7 +98,7 @@
     },
     {
       "area": "Washington (MD only)",
-      "area_average_regular": 3.386,
+      "area_average_regular": 3.369,
       "degraded": false,
       "name": "Bethesda, MD",
       "regular": null,
@@ -123,12 +123,12 @@
       "name": "Baltimore, MD",
       "regular": null,
       "slug": "baltimore-md",
-      "stale": false,
+      "stale": true,
       "station_prices": false
     },
     {
       "area": "Annapolis",
-      "area_average_regular": 3.253,
+      "area_average_regular": 3.252,
       "degraded": false,
       "name": "Annapolis, MD",
       "regular": null,
@@ -138,7 +138,7 @@
     },
     {
       "area": "Frederick",
-      "area_average_regular": 3.28,
+      "area_average_regular": 3.268,
       "degraded": false,
       "name": "Frederick, MD",
       "regular": null,
