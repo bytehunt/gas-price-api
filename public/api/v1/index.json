@@ -1,13 +1,11 @@
 {
-  "degraded_count": 1,
+  "degraded_count": 0,
   "endpoints": {
     "index": "api/v1/index.json",
     "location": "api/v1/locations/{slug}.json",
     "summary": "api/v1/summary.json"
   },
-  "failures": [
-    "baltimore-md: lost all stations, served stale"
-  ],
+  "failures": [],
   "fuels": {
     "diesel": "Diesel",
     "e85": "E85",
@@ -16,7 +14,7 @@
     "regular": "Regular",
     "unl88": "UNL88 (E15)"
   },
-  "generated_at": "2026-12-21T15:08:58.196900+00:00",
+  "generated_at": "2026-12-21T22:37:29.517762+00:00",
   "location_count": 11,
   "locations": [
     {
@@ -66,7 +64,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:08:59.669903Z",
+      "generated_at": "2026-12-21T22:37:30.933616Z",
       "name": "Mulberry St (Downtown Baltimore)",
       "place": {
         "country": "US",
@@ -160,7 +158,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:10:18.488074Z",
+      "generated_at": "2026-12-21T22:38:00.588058Z",
       "name": "Compass Rd (Middle River)",
       "place": {
         "country": "US",
@@ -254,7 +252,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:10:51.748744Z",
+      "generated_at": "2026-12-21T22:38:40.840049Z",
       "name": "Pulaski Hwy (Rosedale)",
       "place": {
         "country": "US",
@@ -340,7 +338,7 @@
         }
       },
       "cheapest": {},
-      "count": 51,
+      "count": 50,
       "degraded": false,
       "fuels": [
         "regular",
@@ -348,7 +346,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:11:33.806013Z",
+      "generated_at": "2026-12-21T22:39:34.846073Z",
       "name": "Belair Rd (Hamilton)",
       "place": {
         "country": "US",
@@ -442,7 +440,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:12:16.529266Z",
+      "generated_at": "2026-12-21T22:39:54.366525Z",
       "name": "Rockville, MD",
       "place": {
         "country": "US",
@@ -536,13 +534,13 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:13:03.973846Z",
+      "generated_at": "2026-12-21T22:40:21.391687Z",
       "name": "Silver Spring, MD",
       "place": {
         "country": "US",
         "display_name": "20910, Montgomery County, Maryland, United States",
-        "lat": 38.9972584,
-        "lon": -77.0271393,
+        "lat": 38.9972514,
+        "lon": -77.027139,
         "query": "20910",
         "region": "Maryland"
       },
@@ -630,7 +628,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:13:45.466957Z",
+      "generated_at": "2026-12-21T22:40:48.391025Z",
       "name": "Bethesda, MD",
       "place": {
         "country": "US",
@@ -724,7 +722,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:14:40.024941Z",
+      "generated_at": "2026-12-21T22:41:22.657799Z",
       "name": "Columbia, MD",
       "place": {
         "country": "US",
@@ -774,39 +772,39 @@
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-12-20T00:00:00Z",
+        "as_of": "2026-12-21T00:00:00Z",
         "month_ago": {
-          "diesel": 5.993,
-          "midgrade": 4.248,
-          "premium": 4.538,
-          "regular": 3.68
+          "diesel": 5.977,
+          "midgrade": 4.207,
+          "premium": 4.51,
+          "regular": 3.641
         },
         "prices": {
-          "diesel": 5.333,
-          "midgrade": 3.756,
-          "premium": 4.084,
+          "diesel": 5.32,
+          "midgrade": 3.79,
+          "premium": 4.077,
           "regular": 3.224
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.43,
-          "midgrade": 3.864,
-          "premium": 4.194,
-          "regular": 3.307
+          "diesel": 5.429,
+          "midgrade": 3.848,
+          "premium": 4.173,
+          "regular": 3.302
         },
         "year_ago": {
-          "diesel": 3.649,
-          "midgrade": 3.281,
-          "premium": 3.562,
-          "regular": 2.742
+          "diesel": 3.64,
+          "midgrade": 3.258,
+          "premium": 3.564,
+          "regular": 2.734
         },
         "yesterday": {
-          "diesel": 5.342,
-          "midgrade": 3.743,
-          "premium": 4.095,
-          "regular": 3.229
+          "diesel": 5.333,
+          "midgrade": 3.756,
+          "premium": 4.084,
+          "regular": 3.224
         }
       },
       "cheapest": {},
@@ -818,7 +816,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T05:41:39.291398Z",
+      "generated_at": "2026-12-21T22:41:48.438238Z",
       "name": "Baltimore, MD",
       "place": {
         "country": "US",
@@ -830,7 +828,7 @@
       },
       "radius_mi": 6.0,
       "slug": "baltimore-md",
-      "stale": true,
+      "stale": false,
       "station_prices": false,
       "stats": {
         "diesel": {
@@ -912,7 +910,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:17:32.747685Z",
+      "generated_at": "2026-12-21T22:42:27.051270Z",
       "name": "Annapolis, MD",
       "place": {
         "country": "US",
@@ -1006,7 +1004,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-21T15:18:51.547049Z",
+      "generated_at": "2026-12-21T22:42:56.313322Z",
       "name": "Frederick, MD",
       "place": {
         "country": "US",

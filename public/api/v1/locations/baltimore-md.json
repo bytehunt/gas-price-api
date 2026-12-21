@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Baltimore",
-    "as_of": "2026-12-20T00:00:00Z",
+    "as_of": "2026-12-21T00:00:00Z",
     "month_ago": {
-      "diesel": 5.993,
-      "midgrade": 4.248,
-      "premium": 4.538,
-      "regular": 3.68
+      "diesel": 5.977,
+      "midgrade": 4.207,
+      "premium": 4.51,
+      "regular": 3.641
     },
     "prices": {
-      "diesel": 5.333,
-      "midgrade": 3.756,
-      "premium": 4.084,
+      "diesel": 5.32,
+      "midgrade": 3.79,
+      "premium": 4.077,
       "regular": 3.224
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.43,
-      "midgrade": 3.864,
-      "premium": 4.194,
-      "regular": 3.307
+      "diesel": 5.429,
+      "midgrade": 3.848,
+      "premium": 4.173,
+      "regular": 3.302
     },
     "year_ago": {
-      "diesel": 3.649,
-      "midgrade": 3.281,
-      "premium": 3.562,
-      "regular": 2.742
+      "diesel": 3.64,
+      "midgrade": 3.258,
+      "premium": 3.564,
+      "regular": 2.734
     },
     "yesterday": {
-      "diesel": 5.342,
-      "midgrade": 3.743,
-      "premium": 4.095,
-      "regular": 3.229
+      "diesel": 5.333,
+      "midgrade": 3.756,
+      "premium": 4.084,
+      "regular": 3.224
     }
   },
   "cheapest": {},
@@ -45,11 +45,10 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-21T05:41:39.291398Z",
+  "generated_at": "2026-12-21T22:41:48.438238Z",
   "name": "Baltimore, MD",
   "notes": [
-    "no per-station prices for this area; station locations plus area averages",
-    "overpass: all overpass endpoints failed: https://overpass.private.coffee/api/interpreter -> non-JSON response ('<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\n    \"http://www.w3.org/T')"
+    "no per-station prices for this area; station locations plus area averages"
   ],
   "place": {
     "country": "US",
@@ -74,8 +73,7 @@
     "overpass",
     "aaa"
   ],
-  "stale": true,
-  "stale_as_of": "2026-12-21T15:08:58.196900+00:00",
+  "stale": false,
   "station_prices": false,
   "stations": [
     {

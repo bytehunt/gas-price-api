@@ -9,10 +9,10 @@
       "source": "aaa"
     },
     "midgrade": {
-      "area": "Baltimore",
-      "location": "Baltimore, MD",
-      "location_slug": "baltimore-md",
-      "price": 3.756,
+      "area": "Frederick",
+      "location": "Frederick, MD",
+      "location_slug": "frederick-md",
+      "price": 3.762,
       "scope": "metro",
       "source": "aaa"
     },
@@ -34,7 +34,7 @@
     }
   },
   "cheapest_by_fuel": {},
-  "generated_at": "2026-12-21T15:08:58.196900+00:00",
+  "generated_at": "2026-12-21T22:37:29.517762+00:00",
   "locations": [
     {
       "area": "Baltimore",
@@ -123,7 +123,7 @@
       "name": "Baltimore, MD",
       "regular": null,
       "slug": "baltimore-md",
-      "stale": true,
+      "stale": false,
       "station_prices": false
     },
     {
