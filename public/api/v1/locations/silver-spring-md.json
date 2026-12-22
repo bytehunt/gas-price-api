@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-21T22:40:21.391687Z",
+  "generated_at": "2026-12-22T06:46:54.118780Z",
   "name": "Silver Spring, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -54,7 +54,7 @@
     "country": "US",
     "display_name": "20910, Montgomery County, Maryland, United States",
     "lat": 38.9972514,
-    "lon": -77.027139,
+    "lon": -77.0271391,
     "query": "20910",
     "region": "Maryland"
   },
