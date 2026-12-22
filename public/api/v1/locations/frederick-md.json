@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Frederick",
-    "as_of": "2026-12-21T00:00:00Z",
+    "as_of": "2026-12-22T00:00:00Z",
     "month_ago": {
-      "diesel": 5.978,
-      "midgrade": 4.154,
-      "premium": 4.513,
-      "regular": 3.689
+      "diesel": 5.984,
+      "midgrade": 4.167,
+      "premium": 4.488,
+      "regular": 3.674
     },
     "prices": {
-      "diesel": 5.31,
-      "midgrade": 3.762,
-      "premium": 4.061,
-      "regular": 3.268
+      "diesel": 5.301,
+      "midgrade": 3.731,
+      "premium": 4.019,
+      "regular": 3.256
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.43,
-      "midgrade": 3.836,
-      "premium": 4.165,
-      "regular": 3.349
+      "diesel": 5.428,
+      "midgrade": 3.86,
+      "premium": 4.157,
+      "regular": 3.34
     },
     "year_ago": {
-      "diesel": 3.729,
-      "midgrade": 3.251,
-      "premium": 3.678,
-      "regular": 2.833
+      "diesel": 3.739,
+      "midgrade": 3.332,
+      "premium": 3.672,
+      "regular": 2.846
     },
     "yesterday": {
-      "diesel": 5.322,
-      "midgrade": 3.754,
-      "premium": 4.093,
-      "regular": 3.28
+      "diesel": 5.31,
+      "midgrade": 3.762,
+      "premium": 4.061,
+      "regular": 3.268
     }
   },
   "cheapest": {},
@@ -45,11 +45,10 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-22T06:53:15.299489Z",
+  "generated_at": "2026-12-22T23:05:41.726366Z",
   "name": "Frederick, MD",
   "notes": [
-    "no per-station prices for this area; station locations plus area averages",
-    "overpass: all overpass endpoints failed: https://overpass.private.coffee/api/interpreter -> non-JSON response ('<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\\n    \"http://www.w3.org/T')"
+    "no per-station prices for this area; station locations plus area averages"
   ],
   "place": {
     "country": "US",
@@ -74,8 +73,7 @@
     "overpass",
     "aaa"
   ],
-  "stale": true,
-  "stale_as_of": "2026-12-22T16:43:21.721560+00:00",
+  "stale": false,
   "station_prices": false,
   "stations": [
     {
