@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-24T18:51:35.233489Z",
+  "generated_at": "2026-12-25T01:19:31.617559Z",
   "name": "Silver Spring, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -53,8 +53,8 @@
   "place": {
     "country": "US",
     "display_name": "20910, Montgomery County, Maryland, United States",
-    "lat": 38.997259,
-    "lon": -77.0271526,
+    "lat": 38.9972563,
+    "lon": -77.027107,
     "query": "20910",
     "region": "Maryland"
   },
@@ -263,7 +263,7 @@
       },
       "brand": "Exxon",
       "cash_prices": {},
-      "distance_mi": 1.04,
+      "distance_mi": 1.05,
       "id": "osm:way/370361091",
       "lat": 39.0082776,
       "lon": -77.0404475,
@@ -527,7 +527,7 @@
       },
       "brand": null,
       "cash_prices": {},
-      "distance_mi": 1.89,
+      "distance_mi": 1.88,
       "id": "osm:way/265147218",
       "lat": 38.9931666,
       "lon": -76.9924088,
@@ -571,7 +571,7 @@
       },
       "brand": "Sunoco",
       "cash_prices": {},
-      "distance_mi": 1.95,
+      "distance_mi": 1.94,
       "id": "osm:way/292847893",
       "lat": 38.9995422,
       "lon": -76.9910353,
