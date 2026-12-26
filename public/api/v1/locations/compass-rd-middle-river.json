@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-26T17:39:37.160496Z",
+  "generated_at": "2026-12-26T21:46:23.179277Z",
   "name": "Compass Rd (Middle River)",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -100,20 +100,20 @@
     },
     {
       "address": {
-        "city": null,
+        "city": "Middle River",
         "country": null,
-        "line1": null,
+        "line1": "601 Compass Road",
         "line2": null,
-        "postal_code": null,
-        "region": null
+        "postal_code": "21220",
+        "region": "MD"
       },
-      "brand": null,
+      "brand": "Carroll",
       "cash_prices": {},
       "distance_mi": 0.69,
       "id": "osm:node/966497025",
       "lat": 39.3435605,
       "lon": -76.449407,
-      "name": "BP",
+      "name": "Carroll Motor Fuels",
       "prices": {},
       "rating": null,
       "ratings_count": null,
