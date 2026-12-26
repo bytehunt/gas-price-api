@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Washington (MD only)",
-    "as_of": "2026-12-25T00:00:00Z",
+    "as_of": "2026-12-26T00:00:00Z",
     "month_ago": {
-      "diesel": 5.991,
-      "midgrade": 4.358,
-      "premium": 4.685,
-      "regular": 3.681
+      "diesel": 5.951,
+      "midgrade": 4.343,
+      "premium": 4.676,
+      "regular": 3.647
     },
     "prices": {
-      "diesel": 5.422,
-      "midgrade": 4.003,
-      "premium": 4.323,
-      "regular": 3.33
+      "diesel": 5.375,
+      "midgrade": 4.009,
+      "premium": 4.325,
+      "regular": 3.327
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.489,
-      "midgrade": 4.034,
-      "premium": 4.391,
-      "regular": 3.377
+      "diesel": 5.462,
+      "midgrade": 4.051,
+      "premium": 4.397,
+      "regular": 3.385
     },
     "year_ago": {
-      "diesel": 3.726,
-      "midgrade": 3.517,
-      "premium": 3.889,
-      "regular": 2.898
+      "diesel": 3.73,
+      "midgrade": 3.501,
+      "premium": 3.902,
+      "regular": 2.897
     },
     "yesterday": {
-      "diesel": 5.428,
-      "midgrade": 4.022,
-      "premium": 4.337,
-      "regular": 3.331
+      "diesel": 5.422,
+      "midgrade": 4.003,
+      "premium": 4.323,
+      "regular": 3.33
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-26T01:09:13.664209Z",
+  "generated_at": "2026-12-26T09:53:04.853634Z",
   "name": "Silver Spring, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -53,8 +53,8 @@
   "place": {
     "country": "US",
     "display_name": "20910, Montgomery County, Maryland, United States",
-    "lat": 38.997259,
-    "lon": -77.0271526,
+    "lat": 38.9972525,
+    "lon": -77.027134,
     "query": "20910",
     "region": "Maryland"
   },
@@ -571,7 +571,7 @@
       },
       "brand": "Sunoco",
       "cash_prices": {},
-      "distance_mi": 1.95,
+      "distance_mi": 1.94,
       "id": "osm:way/292847893",
       "lat": 38.9995422,
       "lon": -76.9910353,

@@ -12,7 +12,7 @@
       "area": "Frederick",
       "location": "Frederick, MD",
       "location_slug": "frederick-md",
-      "price": 3.687,
+      "price": 3.725,
       "scope": "metro",
       "source": "aaa"
     },
@@ -20,7 +20,7 @@
       "area": "Frederick",
       "location": "Frederick, MD",
       "location_slug": "frederick-md",
-      "price": 4.021,
+      "price": 4.024,
       "scope": "metro",
       "source": "aaa"
     },
@@ -34,7 +34,7 @@
     }
   },
   "cheapest_by_fuel": {},
-  "generated_at": "2026-12-26T01:08:52.530157+00:00",
+  "generated_at": "2026-12-26T09:52:44.711567+00:00",
   "locations": [
     {
       "area": "Baltimore",
@@ -78,7 +78,7 @@
     },
     {
       "area": "Washington (MD only)",
-      "area_average_regular": 3.33,
+      "area_average_regular": 3.327,
       "degraded": false,
       "name": "Rockville, MD",
       "regular": null,
@@ -88,7 +88,7 @@
     },
     {
       "area": "Washington (MD only)",
-      "area_average_regular": 3.33,
+      "area_average_regular": 3.327,
       "degraded": false,
       "name": "Silver Spring, MD",
       "regular": null,
@@ -98,7 +98,7 @@
     },
     {
       "area": "Washington (MD only)",
-      "area_average_regular": 3.33,
+      "area_average_regular": 3.327,
       "degraded": false,
       "name": "Bethesda, MD",
       "regular": null,
@@ -128,7 +128,7 @@
     },
     {
       "area": "Annapolis",
-      "area_average_regular": 3.188,
+      "area_average_regular": 3.185,
       "degraded": false,
       "name": "Annapolis, MD",
       "regular": null,
@@ -138,7 +138,7 @@
     },
     {
       "area": "Frederick",
-      "area_average_regular": 3.203,
+      "area_average_regular": 3.206,
       "degraded": false,
       "name": "Frederick, MD",
       "regular": null,
