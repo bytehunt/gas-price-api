@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2026-12-25T18:42:49.952338Z",
+  "generated_at": "2026-12-26T01:09:13.664209Z",
   "name": "Silver Spring, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
@@ -53,8 +53,8 @@
   "place": {
     "country": "US",
     "display_name": "20910, Montgomery County, Maryland, United States",
-    "lat": 38.9972525,
-    "lon": -77.027134,
+    "lat": 38.997259,
+    "lon": -77.0271526,
     "query": "20910",
     "region": "Maryland"
   },
@@ -571,7 +571,7 @@
       },
       "brand": "Sunoco",
       "cash_prices": {},
-      "distance_mi": 1.94,
+      "distance_mi": 1.95,
       "id": "osm:way/292847893",
       "lat": 38.9995422,
       "lon": -76.9910353,
