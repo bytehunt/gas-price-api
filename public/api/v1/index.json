@@ -14,45 +14,45 @@
     "regular": "Regular",
     "unl88": "UNL88 (E15)"
   },
-  "generated_at": "2026-12-29T07:00:35.900607+00:00",
+  "generated_at": "2026-12-29T17:13:58.838771+00:00",
   "location_count": 11,
   "locations": [
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         },
         "prices": {
-          "diesel": 5.252,
-          "midgrade": 3.76,
-          "premium": 4.047,
-          "regular": 3.176
+          "diesel": 5.238,
+          "midgrade": 3.777,
+          "premium": 4.062,
+          "regular": 3.189
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.32,
-          "midgrade": 3.79,
-          "premium": 4.077,
-          "regular": 3.224
+          "diesel": 5.321,
+          "midgrade": 3.783,
+          "premium": 4.075,
+          "regular": 3.22
         },
         "year_ago": {
-          "diesel": 3.63,
-          "midgrade": 3.251,
-          "premium": 3.53,
-          "regular": 2.722
+          "diesel": 3.627,
+          "midgrade": 3.262,
+          "premium": 3.544,
+          "regular": 2.723
         },
         "yesterday": {
-          "diesel": 5.253,
-          "midgrade": 3.731,
-          "premium": 4.013,
-          "regular": 3.156
+          "diesel": 5.252,
+          "midgrade": 3.76,
+          "premium": 4.047,
+          "regular": 3.176
         }
       },
       "cheapest": {},
@@ -64,13 +64,13 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:00:37.581101Z",
+      "generated_at": "2026-12-29T17:14:00.195778Z",
       "name": "Mulberry St (Downtown Baltimore)",
       "place": {
         "country": "US",
         "display_name": "427, West Mulberry Street, Chinatown, Downtown, Baltimore, Maryland, 21201, United States",
-        "lat": 39.293779,
-        "lon": -76.6221706,
+        "lat": 39.293778,
+        "lon": -76.6221733,
         "query": "427 W Mulberry St, Baltimore, MD",
         "region": "Maryland"
       },
@@ -114,39 +114,39 @@
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         },
         "prices": {
-          "diesel": 5.252,
-          "midgrade": 3.76,
-          "premium": 4.047,
-          "regular": 3.176
+          "diesel": 5.238,
+          "midgrade": 3.777,
+          "premium": 4.062,
+          "regular": 3.189
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.32,
-          "midgrade": 3.79,
-          "premium": 4.077,
-          "regular": 3.224
+          "diesel": 5.321,
+          "midgrade": 3.783,
+          "premium": 4.075,
+          "regular": 3.22
         },
         "year_ago": {
-          "diesel": 3.63,
-          "midgrade": 3.251,
-          "premium": 3.53,
-          "regular": 2.722
+          "diesel": 3.627,
+          "midgrade": 3.262,
+          "premium": 3.544,
+          "regular": 2.723
         },
         "yesterday": {
-          "diesel": 5.253,
-          "midgrade": 3.731,
-          "premium": 4.013,
-          "regular": 3.156
+          "diesel": 5.252,
+          "midgrade": 3.76,
+          "premium": 4.047,
+          "regular": 3.176
         }
       },
       "cheapest": {},
@@ -158,7 +158,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:00:42.298347Z",
+      "generated_at": "2026-12-29T17:14:04.129567Z",
       "name": "Compass Rd (Middle River)",
       "place": {
         "country": "US",
@@ -208,39 +208,39 @@
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         },
         "prices": {
-          "diesel": 5.252,
-          "midgrade": 3.76,
-          "premium": 4.047,
-          "regular": 3.176
+          "diesel": 5.238,
+          "midgrade": 3.777,
+          "premium": 4.062,
+          "regular": 3.189
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.32,
-          "midgrade": 3.79,
-          "premium": 4.077,
-          "regular": 3.224
+          "diesel": 5.321,
+          "midgrade": 3.783,
+          "premium": 4.075,
+          "regular": 3.22
         },
         "year_ago": {
-          "diesel": 3.63,
-          "midgrade": 3.251,
-          "premium": 3.53,
-          "regular": 2.722
+          "diesel": 3.627,
+          "midgrade": 3.262,
+          "premium": 3.544,
+          "regular": 2.723
         },
         "yesterday": {
-          "diesel": 5.253,
-          "midgrade": 3.731,
-          "premium": 4.013,
-          "regular": 3.156
+          "diesel": 5.252,
+          "midgrade": 3.76,
+          "premium": 4.047,
+          "regular": 3.176
         }
       },
       "cheapest": {},
@@ -252,7 +252,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:00:47.350434Z",
+      "generated_at": "2026-12-29T17:14:09.216526Z",
       "name": "Pulaski Hwy (Rosedale)",
       "place": {
         "country": "US",
@@ -302,39 +302,39 @@
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         },
         "prices": {
-          "diesel": 5.252,
-          "midgrade": 3.76,
-          "premium": 4.047,
-          "regular": 3.176
+          "diesel": 5.238,
+          "midgrade": 3.777,
+          "premium": 4.062,
+          "regular": 3.189
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.32,
-          "midgrade": 3.79,
-          "premium": 4.077,
-          "regular": 3.224
+          "diesel": 5.321,
+          "midgrade": 3.783,
+          "premium": 4.075,
+          "regular": 3.22
         },
         "year_ago": {
-          "diesel": 3.63,
-          "midgrade": 3.251,
-          "premium": 3.53,
-          "regular": 2.722
+          "diesel": 3.627,
+          "midgrade": 3.262,
+          "premium": 3.544,
+          "regular": 2.723
         },
         "yesterday": {
-          "diesel": 5.253,
-          "midgrade": 3.731,
-          "premium": 4.013,
-          "regular": 3.156
+          "diesel": 5.252,
+          "midgrade": 3.76,
+          "premium": 4.047,
+          "regular": 3.176
         }
       },
       "cheapest": {},
@@ -346,7 +346,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:00:51.234883Z",
+      "generated_at": "2026-12-29T17:14:13.090492Z",
       "name": "Belair Rd (Hamilton)",
       "place": {
         "country": "US",
@@ -396,39 +396,39 @@
     {
       "benchmark": {
         "area": "Washington (MD only)",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.92,
-          "midgrade": 4.316,
-          "premium": 4.625,
-          "regular": 3.631
+          "diesel": 5.903,
+          "midgrade": 4.31,
+          "premium": 4.622,
+          "regular": 3.61
         },
         "prices": {
-          "diesel": 5.395,
-          "midgrade": 3.989,
-          "premium": 4.318,
-          "regular": 3.324
+          "diesel": 5.385,
+          "midgrade": 4.042,
+          "premium": 4.343,
+          "regular": 3.375
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.435,
-          "midgrade": 4.037,
-          "premium": 4.373,
-          "regular": 3.369
+          "diesel": 5.44,
+          "midgrade": 4.025,
+          "premium": 4.336,
+          "regular": 3.354
         },
         "year_ago": {
-          "diesel": 3.723,
-          "midgrade": 3.459,
+          "diesel": 3.722,
+          "midgrade": 3.489,
           "premium": 3.855,
-          "regular": 2.891
+          "regular": 2.9
         },
         "yesterday": {
-          "diesel": 5.385,
-          "midgrade": 4.019,
-          "premium": 4.297,
-          "regular": 3.317
+          "diesel": 5.395,
+          "midgrade": 3.989,
+          "premium": 4.318,
+          "regular": 3.324
         }
       },
       "cheapest": {},
@@ -440,7 +440,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:00:54.906952Z",
+      "generated_at": "2026-12-29T17:14:16.786142Z",
       "name": "Rockville, MD",
       "place": {
         "country": "US",
@@ -490,39 +490,39 @@
     {
       "benchmark": {
         "area": "Washington (MD only)",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.92,
-          "midgrade": 4.316,
-          "premium": 4.625,
-          "regular": 3.631
+          "diesel": 5.903,
+          "midgrade": 4.31,
+          "premium": 4.622,
+          "regular": 3.61
         },
         "prices": {
-          "diesel": 5.395,
-          "midgrade": 3.989,
-          "premium": 4.318,
-          "regular": 3.324
+          "diesel": 5.385,
+          "midgrade": 4.042,
+          "premium": 4.343,
+          "regular": 3.375
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.435,
-          "midgrade": 4.037,
-          "premium": 4.373,
-          "regular": 3.369
+          "diesel": 5.44,
+          "midgrade": 4.025,
+          "premium": 4.336,
+          "regular": 3.354
         },
         "year_ago": {
-          "diesel": 3.723,
-          "midgrade": 3.459,
+          "diesel": 3.722,
+          "midgrade": 3.489,
           "premium": 3.855,
-          "regular": 2.891
+          "regular": 2.9
         },
         "yesterday": {
-          "diesel": 5.385,
-          "midgrade": 4.019,
-          "premium": 4.297,
-          "regular": 3.317
+          "diesel": 5.395,
+          "midgrade": 3.989,
+          "premium": 4.318,
+          "regular": 3.324
         }
       },
       "cheapest": {},
@@ -534,13 +534,13 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:00:59.012456Z",
+      "generated_at": "2026-12-29T17:14:20.794247Z",
       "name": "Silver Spring, MD",
       "place": {
         "country": "US",
         "display_name": "20910, Montgomery County, Maryland, United States",
-        "lat": 38.997259,
-        "lon": -77.0271526,
+        "lat": 38.9972525,
+        "lon": -77.027134,
         "query": "20910",
         "region": "Maryland"
       },
@@ -584,39 +584,39 @@
     {
       "benchmark": {
         "area": "Washington (MD only)",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.92,
-          "midgrade": 4.316,
-          "premium": 4.625,
-          "regular": 3.631
+          "diesel": 5.903,
+          "midgrade": 4.31,
+          "premium": 4.622,
+          "regular": 3.61
         },
         "prices": {
-          "diesel": 5.395,
-          "midgrade": 3.989,
-          "premium": 4.318,
-          "regular": 3.324
+          "diesel": 5.385,
+          "midgrade": 4.042,
+          "premium": 4.343,
+          "regular": 3.375
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.435,
-          "midgrade": 4.037,
-          "premium": 4.373,
-          "regular": 3.369
+          "diesel": 5.44,
+          "midgrade": 4.025,
+          "premium": 4.336,
+          "regular": 3.354
         },
         "year_ago": {
-          "diesel": 3.723,
-          "midgrade": 3.459,
+          "diesel": 3.722,
+          "midgrade": 3.489,
           "premium": 3.855,
-          "regular": 2.891
+          "regular": 2.9
         },
         "yesterday": {
-          "diesel": 5.385,
-          "midgrade": 4.019,
-          "premium": 4.297,
-          "regular": 3.317
+          "diesel": 5.395,
+          "midgrade": 3.989,
+          "premium": 4.318,
+          "regular": 3.324
         }
       },
       "cheapest": {},
@@ -628,7 +628,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:01:02.945605Z",
+      "generated_at": "2026-12-29T17:14:24.820115Z",
       "name": "Bethesda, MD",
       "place": {
         "country": "US",
@@ -678,39 +678,39 @@
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         },
         "prices": {
-          "diesel": 5.252,
-          "midgrade": 3.76,
-          "premium": 4.047,
-          "regular": 3.176
+          "diesel": 5.238,
+          "midgrade": 3.777,
+          "premium": 4.062,
+          "regular": 3.189
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.32,
-          "midgrade": 3.79,
-          "premium": 4.077,
-          "regular": 3.224
+          "diesel": 5.321,
+          "midgrade": 3.783,
+          "premium": 4.075,
+          "regular": 3.22
         },
         "year_ago": {
-          "diesel": 3.63,
-          "midgrade": 3.251,
-          "premium": 3.53,
-          "regular": 2.722
+          "diesel": 3.627,
+          "midgrade": 3.262,
+          "premium": 3.544,
+          "regular": 2.723
         },
         "yesterday": {
-          "diesel": 5.253,
-          "midgrade": 3.731,
-          "premium": 4.013,
-          "regular": 3.156
+          "diesel": 5.252,
+          "midgrade": 3.76,
+          "premium": 4.047,
+          "regular": 3.176
         }
       },
       "cheapest": {},
@@ -722,7 +722,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:01:07.191385Z",
+      "generated_at": "2026-12-29T17:14:29.005527Z",
       "name": "Columbia, MD",
       "place": {
         "country": "US",
@@ -772,39 +772,39 @@
     {
       "benchmark": {
         "area": "Baltimore",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.79,
-          "midgrade": 4.079,
-          "premium": 4.386,
-          "regular": 3.519
+          "diesel": 5.783,
+          "midgrade": 4.071,
+          "premium": 4.365,
+          "regular": 3.511
         },
         "prices": {
-          "diesel": 5.252,
-          "midgrade": 3.76,
-          "premium": 4.047,
-          "regular": 3.176
+          "diesel": 5.238,
+          "midgrade": 3.777,
+          "premium": 4.062,
+          "regular": 3.189
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.32,
-          "midgrade": 3.79,
-          "premium": 4.077,
-          "regular": 3.224
+          "diesel": 5.321,
+          "midgrade": 3.783,
+          "premium": 4.075,
+          "regular": 3.22
         },
         "year_ago": {
-          "diesel": 3.63,
-          "midgrade": 3.251,
-          "premium": 3.53,
-          "regular": 2.722
+          "diesel": 3.627,
+          "midgrade": 3.262,
+          "premium": 3.544,
+          "regular": 2.723
         },
         "yesterday": {
-          "diesel": 5.253,
-          "midgrade": 3.731,
-          "premium": 4.013,
-          "regular": 3.156
+          "diesel": 5.252,
+          "midgrade": 3.76,
+          "premium": 4.047,
+          "regular": 3.176
         }
       },
       "cheapest": {},
@@ -816,7 +816,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:01:11.432340Z",
+      "generated_at": "2026-12-29T17:14:33.258312Z",
       "name": "Baltimore, MD",
       "place": {
         "country": "US",
@@ -866,39 +866,39 @@
     {
       "benchmark": {
         "area": "Annapolis",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.766,
-          "midgrade": 4.16,
-          "premium": 4.452,
-          "regular": 3.519
+          "diesel": 5.782,
+          "midgrade": 4.155,
+          "premium": 4.449,
+          "regular": 3.513
         },
         "prices": {
-          "diesel": 5.263,
-          "midgrade": 3.904,
-          "premium": 4.138,
-          "regular": 3.202
+          "diesel": 5.254,
+          "midgrade": 3.885,
+          "premium": 4.124,
+          "regular": 3.213
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.341,
-          "midgrade": 3.89,
-          "premium": 4.15,
-          "regular": 3.252
+          "diesel": 5.321,
+          "midgrade": 3.928,
+          "premium": 4.17,
+          "regular": 3.243
         },
         "year_ago": {
-          "diesel": 3.636,
-          "midgrade": 3.367,
-          "premium": 3.61,
-          "regular": 2.727
+          "diesel": 3.639,
+          "midgrade": 3.36,
+          "premium": 3.609,
+          "regular": 2.729
         },
         "yesterday": {
-          "diesel": 5.266,
-          "midgrade": 3.852,
-          "premium": 4.103,
-          "regular": 3.18
+          "diesel": 5.263,
+          "midgrade": 3.904,
+          "premium": 4.138,
+          "regular": 3.202
         }
       },
       "cheapest": {},
@@ -910,7 +910,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:01:15.888328Z",
+      "generated_at": "2026-12-29T17:14:37.240579Z",
       "name": "Annapolis, MD",
       "place": {
         "country": "US",
@@ -960,39 +960,39 @@
     {
       "benchmark": {
         "area": "Frederick",
-        "as_of": "2026-12-28T00:00:00Z",
+        "as_of": "2026-12-29T00:00:00Z",
         "month_ago": {
-          "diesel": 5.822,
-          "midgrade": 4.088,
-          "premium": 4.406,
-          "regular": 3.554
+          "diesel": 5.812,
+          "midgrade": 4.031,
+          "premium": 4.4,
+          "regular": 3.535
         },
         "prices": {
-          "diesel": 5.253,
-          "midgrade": 3.703,
-          "premium": 4.004,
-          "regular": 3.204
+          "diesel": 5.218,
+          "midgrade": 3.786,
+          "premium": 4.083,
+          "regular": 3.282
         },
         "scope": "metro",
         "source": "aaa",
         "url": "https://gasprices.aaa.com/?state=MD",
         "week_ago": {
-          "diesel": 5.31,
-          "midgrade": 3.762,
-          "premium": 4.061,
-          "regular": 3.268
+          "diesel": 5.301,
+          "midgrade": 3.731,
+          "premium": 4.019,
+          "regular": 3.256
         },
         "year_ago": {
           "diesel": 3.719,
-          "midgrade": 3.237,
-          "premium": 3.638,
-          "regular": 2.808
+          "midgrade": 3.283,
+          "premium": 3.653,
+          "regular": 2.825
         },
         "yesterday": {
-          "diesel": 5.261,
-          "midgrade": 3.683,
-          "premium": 3.991,
-          "regular": 3.195
+          "diesel": 5.253,
+          "midgrade": 3.703,
+          "premium": 4.004,
+          "regular": 3.204
         }
       },
       "cheapest": {},
@@ -1004,7 +1004,7 @@
         "premium",
         "diesel"
       ],
-      "generated_at": "2026-12-29T07:01:27.462322Z",
+      "generated_at": "2026-12-29T17:14:41.323261Z",
       "name": "Frederick, MD",
       "place": {
         "country": "US",
