@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Baltimore",
-    "as_of": "2026-12-31T00:00:00Z",
+    "as_of": "2027-01-01T00:00:00Z",
     "month_ago": {
-      "diesel": 5.775,
-      "midgrade": 4.07,
-      "premium": 4.373,
-      "regular": 3.509
+      "diesel": 5.689,
+      "midgrade": 4.036,
+      "premium": 4.341,
+      "regular": 3.455
     },
     "prices": {
-      "diesel": 5.134,
-      "midgrade": 3.752,
-      "premium": 4.043,
-      "regular": 3.175
+      "diesel": 5.094,
+      "midgrade": 3.724,
+      "premium": 4.038,
+      "regular": 3.172
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.263,
+      "diesel": 5.255,
       "midgrade": 3.712,
-      "premium": 4.033,
-      "regular": 3.167
+      "premium": 4.04,
+      "regular": 3.163
     },
     "year_ago": {
-      "diesel": 3.632,
-      "midgrade": 3.315,
-      "premium": 3.618,
-      "regular": 2.826
+      "diesel": 3.633,
+      "midgrade": 3.429,
+      "premium": 3.711,
+      "regular": 2.904
     },
     "yesterday": {
-      "diesel": 5.235,
+      "diesel": 5.134,
       "midgrade": 3.752,
-      "premium": 4.06,
-      "regular": 3.179
+      "premium": 4.043,
+      "regular": 3.175
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2027-01-01T06:48:35.743475Z",
+  "generated_at": "2027-01-01T17:22:07.583336Z",
   "name": "Baltimore, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
