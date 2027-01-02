@@ -1,39 +1,39 @@
 {
   "benchmark": {
     "area": "Washington (MD only)",
-    "as_of": "2027-01-01T00:00:00Z",
+    "as_of": "2027-01-02T00:00:00Z",
     "month_ago": {
-      "diesel": 5.843,
-      "midgrade": 4.21,
-      "premium": 4.551,
-      "regular": 3.569
+      "diesel": 5.816,
+      "midgrade": 4.22,
+      "premium": 4.557,
+      "regular": 3.552
     },
     "prices": {
-      "diesel": 5.286,
-      "midgrade": 4.062,
-      "premium": 4.366,
-      "regular": 3.379
+      "diesel": 5.262,
+      "midgrade": 4.084,
+      "premium": 4.354,
+      "regular": 3.377
     },
     "scope": "metro",
     "source": "aaa",
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
-      "diesel": 5.422,
-      "midgrade": 4.003,
-      "premium": 4.323,
-      "regular": 3.33
+      "diesel": 5.375,
+      "midgrade": 4.009,
+      "premium": 4.325,
+      "regular": 3.327
     },
     "year_ago": {
-      "diesel": 3.721,
-      "midgrade": 3.559,
-      "premium": 3.909,
-      "regular": 2.937
+      "diesel": 3.728,
+      "midgrade": 3.528,
+      "premium": 3.899,
+      "regular": 2.938
     },
     "yesterday": {
-      "diesel": 5.306,
-      "midgrade": 4.079,
-      "premium": 4.387,
-      "regular": 3.38
+      "diesel": 5.286,
+      "midgrade": 4.062,
+      "premium": 4.366,
+      "regular": 3.379
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2027-01-02T06:03:54.102910Z",
+  "generated_at": "2027-01-02T13:38:30.534646Z",
   "name": "Rockville, MD",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"

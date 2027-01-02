@@ -1,17 +1,17 @@
 {
   "benchmark": {
     "area": "Baltimore",
-    "as_of": "2027-01-01T00:00:00Z",
+    "as_of": "2027-01-02T00:00:00Z",
     "month_ago": {
-      "diesel": 5.689,
-      "midgrade": 4.036,
-      "premium": 4.341,
-      "regular": 3.455
+      "diesel": 5.643,
+      "midgrade": 4.012,
+      "premium": 4.322,
+      "regular": 3.432
     },
     "prices": {
-      "diesel": 5.094,
-      "midgrade": 3.724,
-      "premium": 4.038,
+      "diesel": 5.08,
+      "midgrade": 3.719,
+      "premium": 4.04,
       "regular": 3.172
     },
     "scope": "metro",
@@ -19,21 +19,21 @@
     "url": "https://gasprices.aaa.com/?state=MD",
     "week_ago": {
       "diesel": 5.255,
-      "midgrade": 3.712,
-      "premium": 4.04,
+      "midgrade": 3.729,
+      "premium": 4.035,
       "regular": 3.163
     },
     "year_ago": {
-      "diesel": 3.633,
-      "midgrade": 3.429,
-      "premium": 3.711,
-      "regular": 2.904
+      "diesel": 3.625,
+      "midgrade": 3.449,
+      "premium": 3.752,
+      "regular": 2.927
     },
     "yesterday": {
-      "diesel": 5.134,
-      "midgrade": 3.752,
-      "premium": 4.043,
-      "regular": 3.175
+      "diesel": 5.094,
+      "midgrade": 3.724,
+      "premium": 4.038,
+      "regular": 3.172
     }
   },
   "cheapest": {},
@@ -45,7 +45,7 @@
     "premium",
     "diesel"
   ],
-  "generated_at": "2027-01-02T06:03:37.642218Z",
+  "generated_at": "2027-01-02T13:38:14.539152Z",
   "name": "Mulberry St (Downtown Baltimore)",
   "notes": [
     "no per-station prices for this area; station locations plus area averages"
